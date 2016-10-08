@@ -4,5 +4,5 @@ The Rladies is a fast-growing community and there is probably an active group in
 
 Resources:
 
-- [Current Chapters](https://github.com/rladies/starter-kit/wiki/Current-chapters)
+- [Current Chapters](https://github.com/rladies/starter-kit/wiki/Current-Chapters)
 - [Tech Infrastructure for Chapters](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
