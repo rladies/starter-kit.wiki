@@ -36,3 +36,14 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 5. Finally click on Done ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird2.png)
 
 
+## Outlook
+
+
+## Gmail
+
+1. Go to your gmail account, then click on the clog icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
+
+
+
+
+
