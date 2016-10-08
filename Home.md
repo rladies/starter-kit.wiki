@@ -8,3 +8,4 @@ Resources:
 - [Tech Infrastructure for Chapters](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
 - [Organising Events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
 - [Centralised Resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources)
+- [Further Ideas](https://github.com/rladies/starter-kit/wiki/Further-Ideas)
