@@ -41,9 +41,9 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 
 ## Gmail
 
-1. Go to your gmail account, then click on the clog icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
+1. Go to your gmail account, then click on the Settings (clog) icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
 
-
+2. Select the Account & Import, then click on 'Add another email address that you own' (Send mail as section)![](https://github.com/rladies/starter-kit/blob/master/figures/gmail2.png)
 
 
 
