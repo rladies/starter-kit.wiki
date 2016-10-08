@@ -218,4 +218,4 @@ Each meetup subscription costs ~$180/year. The costs are split amongst (up to) t
 - Istanbul owns: Istanbul, Berlin
 - RTP owns: RTP
 - Melbourne owns: Melbourne
-- Nashiville owns: Nashiville
+- Nashville owns: Nashville
