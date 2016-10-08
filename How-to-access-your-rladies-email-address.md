@@ -36,14 +36,17 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 5. Finally click on Done ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird2.png)
 
 
-## Outlook
-
-
 ## Gmail
 
 1. Go to your gmail account, then click on the Settings (clog) icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
 
 2. Select the Account & Import, then click on 'Add another email address that you own' (Send mail as section)![](https://github.com/rladies/starter-kit/blob/master/figures/gmail2.png)
 
+3. Insert you name and email address, then click on 'Next step' ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail3.png)
+
+4. Insert SMTP (mail.rladies.org), port (587), username (here you should enter the entire email address!!!), password and select 'secure connection using TLS'. ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail4.png)
+
+5. Finally click on 'Add account'.
 
 
+## Outlook
