@@ -1,6 +1,6 @@
 You can access your personal email name@rladies.org via webmail and/or an email clients. Below are some examples.
 
-## Webmail
+### Webmail
 
 1. Go to [http://webmail.rladies.org](http://webmail.rladies.org)  
 
@@ -9,7 +9,7 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 3. Your mail box looks will look like this ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail_in.png)
 
   
-## Thunderbird
+### Thunderbird
 
 1. Open Thunderbird Mail, then go to File -> New -> Existing Mail Account
 
@@ -36,7 +36,7 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 5. Finally click on Done ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird2.png)
 
 
-## Gmail
+### Gmail
 
 1. Go to your gmail account, then click on the Settings (clog) icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
 
@@ -49,4 +49,4 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 5. Finally click on 'Add account'.
 
 
-## Outlook
+### Outlook (ToDo)
