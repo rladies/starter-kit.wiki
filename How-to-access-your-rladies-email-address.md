@@ -3,6 +3,7 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 ## Webmail
 
 1. Go to [http://webmail.rladies.org](http://webmail.rladies.org)  
+
 2. Enter your email address and password, as in the screenshot below
 
 ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail.png)
@@ -15,6 +16,7 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 ## Thunderbird
 
 1. Open Thunderbird Mail, then go to File -> New -> Existing Mail Account
+
 2. Enter your full name, email address and password as shown in the screenshot below
 
 ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird1.png)
@@ -37,6 +39,8 @@ You can access your personal email name@rladies.org via webmail and/or an email 
     - incoming: your username (e.g. if your address is maggie@rladies.org, your username is maggie)
     - outgoing: your username (see above)
 
-5. Finally click on the Done modem
+5. Finally click on Done
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird2.png)
 
 
