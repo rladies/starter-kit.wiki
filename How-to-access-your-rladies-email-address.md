@@ -1,4 +1,4 @@
-You can access your personal email name@rladies.org via webmail and/or an email clients. Below are some examples.
+You can access your personal email name@rladies.org via webmail and/or an email clients. Below are some examples.  If you just need to change your password, you can do that [here](http://mailboxes.rladies.org/).
 
 ### Webmail
 
