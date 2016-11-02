@@ -32,9 +32,3 @@ Different ideas:
     * _How to create R-Ladies Database_
 * Advertising, Publicity and Event Discovery: Twitter, LinkedIn, Eventbrite etc. (i.e.,
   popular marketing channels and platforms in your area);  _Database (once developed!)_
-
-### Code of Conduct
-
-Deciding on and enforcing a local variation of the global recommended position as is
-appropriate for the specific community: Individuals who identify as women can be leaders,
-mentors, and members/attendees, others are welcome to attend as event guests. 
