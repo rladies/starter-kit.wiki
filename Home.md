@@ -7,6 +7,6 @@ The Rladies is a fast-growing community and there is probably an active group in
 1. Check [current chapters](https://github.com/rladies/starter-kit/wiki/Current-Chapters). 
 2. Wish to join the Rladies community of organisers? Check our [tech infrastructure for chapters](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
 3. Here are few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
-4. Make sure you read and complay with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code_of_Conduct).
+4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code_of_Conduct).
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources)
 6. [Further Ideas](https://github.com/rladies/starter-kit/wiki/Further-Ideas)
