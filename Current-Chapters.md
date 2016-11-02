@@ -1,5 +1,3 @@
-# Current chapters
-
 The current active chapters of [R-Ladies Global](http://rladies.org) are listed below.  The chapters are grouped by country and the names of the organizers are listed as well.  The @names below indicate usernames in the R-Ladies Slack group (not Twitter handles).
 
 ## USA 
