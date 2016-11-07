@@ -69,7 +69,7 @@ Soumya Kalra (@sokal1456)
 
 **RTP (Research Triangle Park)** 
 
-Elaine McVey (@eamcvey) and Mine Cetinkaya-Rundel (@mine)
+Mine Cetinkaya-Rundel (@mine) and Elaine McVey (@eamcvey) 
 
 - meetup: [https://www.meetup.com/R-Ladies-RTP/](https://www.meetup.com/R-Ladies-RTP/)
 - twitter: [https://twitter.com/RLadiesRTP](https://twitter.com/RLadiesRTP)
@@ -91,7 +91,7 @@ Mine Dogucu (@mdogucu)
 
 **London** 
 
-Alice Daish (@adaish), Chiin Tan (@chiin), Claudia Vitolo (@claudia), Hannah Frick (@hannah), Rachel Kirkham (@r_grrrl)
+Chiin-Rui Tan (@chiin), Alice Daish (@adaish), Claudia Vitolo (@claudia), Hannah Frick (@hannah), Rachel Kirkham (@r_grrrl)
 
 - meetup: [https://www.meetup.com/rladies-london/](https://www.meetup.com/rladies-london/)
 - twitter: [https://twitter.com/RLadiesLondon](https://twitter.com/RLadiesLondon)
@@ -218,13 +218,13 @@ Currently a subgroup of the Warsaw R Users Group meetup.
 
 --------------------------------------------
 
-## Meetup accounts 
+## Meetup account ownership
 
 SF owns: SF, LA, Paris    
-London owns: London, Madrid, Barcelona  
-NY owns: NY, Boston   
-Istanbul owns: Istanbul
-Berlin owns: Berlin
-RTP owns: RTP   
-Melbourne owns: Melbourne, Izmir  
-Nashville owns: Nashville, Columbus   
+London owns: London, Madrid, Barcelona     
+NY owns: NY, Boston      
+Istanbul owns: Istanbul      
+Berlin owns: Berlin     
+RTP owns: RTP     
+Melbourne owns: Melbourne, Izmir      
+Nashville owns: Nashville, Columbus      
