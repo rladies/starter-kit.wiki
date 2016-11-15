@@ -30,12 +30,14 @@
 
 #### GitHub
 
-* There is a [global organisation](http://github.com/rladies) to which you can add
-  repositories as needed. Contact any of the admins (e.g. @hannah) of the GitHub
-  organisation to be added as a member.
-* Local GitHub organisation (optional) should also use the “R-Ladies [your location]”
-  format for the organisation name, for example: “R-Ladies San Francisco” or
-  “R-Ladies London”, and “rladies-your-location” for the URL.
+* There is a [global organisation](http://github.com/rladies) to collect all material
+  related to R-Ladies in one place, so it's easier to know what's out there and get
+  inspired by what other chapters did. Contact any of the admins (e.g. @hannah) of the
+  GitHub organisation to be added as a member.
+* You can add repositories as needed. If you have presentations, please add them all to
+  one repo for your chapter, e.g., meetup-presentations_london. If you have code for a
+  workshop you can add a new repository for that. Please name it location_*, e.g.,
+  london_20161130_h2o-and-r.
 
 #### Slack
 
