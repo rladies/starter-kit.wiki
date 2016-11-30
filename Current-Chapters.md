@@ -145,7 +145,7 @@ Ivonne Rentería (@irenteria)
 
 **Madrid** 
 
-Bea Hernández (@b)
+Bea Hernández (@b), Inés Huertas (@ines) and Leticia Martín-Fuertes (@nimbusaeta)
 
 - meetup: [https://www.meetup.com/rladies-madrid/](https://www.meetup.com/rladies-madrid/)
 - twitter: [https://twitter.com/RLadiesMAD](https://twitter.com/RLadiesMAD)
@@ -159,6 +159,14 @@ Maëlle Salmon (@maelle) and Rebeca Huerga (@rebitt)
 - meetup: [http://www.meetup.com/rladies-barcelona/](http://www.meetup.com/rladies-barcelona/)
 - twitter: [https://twitter.com/RLadiesBCN](https://twitter.com/RLadiesBCN)
 - email: bcn@rladies.org
+
+**Valencia** 
+
+Lidia Contreras (@liconoc) 
+
+- meetup: They are still working on the organization
+- twitter: [https://twitter.com/RLadiesValencia](https://twitter.com/RLadiesValencia)
+- email: 
 
 
 ## Taiwan
