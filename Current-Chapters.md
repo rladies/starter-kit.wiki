@@ -224,7 +224,7 @@ SF owns: SF, LA, Paris
 London owns: London, Madrid, Barcelona     
 NY owns: NY, Boston      
 Istanbul owns: Istanbul      
-Berlin owns: Berlin     
-RTP owns: RTP     
+Berlin owns: Berlin, Dublin, Tbilisi
+RTP owns: RTP, Ames, Connecticut
 Melbourne owns: Melbourne, Izmir      
-Nashville owns: Nashville, Columbus      
+Nashville owns: Nashville, Columbus, Manchester     
