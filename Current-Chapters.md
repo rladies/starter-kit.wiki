@@ -23,6 +23,9 @@ Katie Scranton (@kscranto)
 ### Iowa
 
 **Ames**
+
+Samantha Tyner (@sctyner)
+
 - meetup: [https://www.meetup.com/R-Ladies-Ames/](https://www.meetup.com/R-Ladies-Ames/)
 - twitter: [https://twitter.com/RLadiesAmes](https://twitter.com/RLadiesAmes)
 - email:
