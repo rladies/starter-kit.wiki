@@ -20,6 +20,12 @@ Katie Scranton (@kscranto)
 - twitter: [https://twitter.com/RLadiesLA](https://twitter.com/RLadiesLA)
 - email: la@rladies.org
 
+### Iowa
+
+**Ames**
+- meetup: [https://www.meetup.com/R-Ladies-Ames/](https://www.meetup.com/R-Ladies-Ames/)
+- twitter: [https://twitter.com/RLadiesAmes](https://twitter.com/RLadiesAmes)
+- email:
 
 ### Massachusetts
 
