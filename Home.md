@@ -11,4 +11,4 @@ The Rladies is a fast-growing community and there is probably an active group in
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to Rladies repositories
 6. [Further Ideas](https://github.com/rladies/starter-kit/wiki/Further-Ideas)
 
-*Please, take a look at the Aligment December 2016 [document](https://github.com/rladies/starter-kit/raw/master/R-LadiesGlobalAlignmentDecember2016.pdf)* 
+**Please, take a look at the Aligment December 2016 [document](https://github.com/rladies/starter-kit/raw/master/R-LadiesGlobalAlignmentDecember2016.pdf)** 
