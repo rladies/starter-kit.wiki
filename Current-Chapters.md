@@ -96,6 +96,16 @@ Mine Dogucu (@mdogucu)
 - email: columbus@rladies.org
 
 
+### Washington D.C.
+
+Kelly Obriant (@kellyo) and Pri Oberi (@prioberi)
+
+- meetup: [https://www.meetup.com/rladies-dc/](https://www.meetup.com/rladies-dc)
+- twitter: 
+- email: dc@rladies.org
+
+
+
 ## UK
 
 **London** 
@@ -239,7 +249,7 @@ Currently a subgroup of the Warsaw R Users Group meetup.
 
 SF owns: SF, LA, Paris    
 London owns: London, Madrid, Barcelona     
-NY owns: NY, Boston      
+NY owns: NY, Boston, DC      
 Istanbul owns: Istanbul      
 Berlin owns: Berlin, Dublin, Tbilisi	
 RTP owns: RTP, Ames, Connecticut	
