@@ -98,7 +98,7 @@ Mine Dogucu (@mdogucu)
 
 ### Washington D.C.
 
-Kelly Obriant (@kellyo) and Pri Oberi (@prioberi)
+Kelly Obriant (@kellyo) and Pri Oberoi (@prioberoi)
 
 - meetup: [https://www.meetup.com/rladies-dc/](https://www.meetup.com/rladies-dc)
 - twitter: 
