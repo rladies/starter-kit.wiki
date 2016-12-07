@@ -28,7 +28,7 @@ Samantha Tyner (@sctyner)
 
 - meetup: [https://www.meetup.com/R-Ladies-Ames/](https://www.meetup.com/R-Ladies-Ames/)
 - twitter: [https://twitter.com/RLadiesAmes](https://twitter.com/RLadiesAmes)
-- email:
+- email: ames@rladies.org
 
 ### Massachusetts
 
@@ -185,7 +185,7 @@ Lidia Contreras (@liconoc)
 
 - meetup: They are still working on the organization
 - twitter: [https://twitter.com/RLadiesValencia](https://twitter.com/RLadiesValencia)
-- email: 
+- email: valencia@rladies.org
 
 
 ## Taiwan
