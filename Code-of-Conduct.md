@@ -1,7 +1,7 @@
 ### Languages
 
-- [English](#English)
-- [Spanish](#Spanish)
+- [English](#english)
+- [Spanish](#spanish)
 
 # English
 R-Ladies is dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form.
