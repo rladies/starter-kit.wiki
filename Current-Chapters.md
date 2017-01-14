@@ -236,11 +236,24 @@ Currently a subgroup of the Warsaw R Users Group meetup.
 
 ## Portugal
 
-**Lisbon** Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
+**Lisbon** 
+
+Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
 
 - meetup: [https://www.meetup.com/R-Ladies-Lisboa/](https://www.meetup.com/R-Ladies-Lisboa/)
 - twitter: [https://twitter.com/RLadiesLx](https://twitter.com/RLadiesLx)
 - email: lisbon@rladies.org
+
+
+## Argentina
+
+**Buenos Aires** 
+
+Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.vazquez)
+
+- meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
+- twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
+- email: 	buenosaires@rladies.org
 
 
 --------------------------------------------
@@ -253,5 +266,5 @@ NY owns: NY, Boston, DC
 Istanbul owns: Istanbul      
 Berlin owns: Berlin, Dublin, Tbilisi	
 RTP owns: RTP, Ames, Connecticut	
-Melbourne owns: Melbourne, Izmir      
+Melbourne owns: Melbourne, Izmir, Buenos Aires      
 Nashville owns: Nashville, Columbus, Manchester     
