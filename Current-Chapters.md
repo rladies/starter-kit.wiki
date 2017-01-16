@@ -258,11 +258,12 @@ Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
 
 ## Meetup account ownership
 
-SF owns: SF, LA, Paris    
-London owns: London, Madrid, Barcelona     
-NY owns: NY, Boston, DC      
-Istanbul owns: Istanbul      
-Berlin owns: Berlin, Dublin, Tbilisi	
-RTP owns: RTP, Ames, Connecticut	
-Melbourne owns: Melbourne, Izmir, Buenos Aires      
-Nashville owns: Nashville, Columbus, Manchester     
+SF owns: SF, LA, Paris (Gabriela de Queiroz)   
+London owns: London, Madrid, Barcelona (Chiin)    
+NY owns: NY, Boston, DC (Soumya Kalra)     
+Istanbul owns: Istanbul (Hazel)    
+Berlin owns: Berlin, Dublin, Tbilisi (Christin Zasada)	
+RTP owns: RTP, Ames, Connecticut (Mine Cetinkaya-Rundel)	
+Melbourne owns: Melbourne, Izmir, Buenos Aires (Göknur)      
+Nashville owns: Nashville, Columbus, Manchester (Jennifer Thompson)    
+Lisbon owns: Lisbon (Carolina Frias)
