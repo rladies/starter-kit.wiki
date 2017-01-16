@@ -105,7 +105,6 @@ Kelly Obriant (@kellyo) and Pri Oberoi (@prioberoi)
 - email: dc@rladies.org
 
 
-
 ## UK
 
 **London** 
@@ -115,6 +114,16 @@ Chiin-Rui Tan (@chiin), Alice Daish (@adaish), Claudia Vitolo (@claudia), Hannah
 - meetup: [https://www.meetup.com/rladies-london/](https://www.meetup.com/rladies-london/)
 - twitter: [https://twitter.com/RLadiesLondon](https://twitter.com/RLadiesLondon)
 - email: london@rladies.org
+
+## Argentina
+
+**Buenos Aires** 
+
+Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.vazquez)
+
+- meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
+- twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
+- email: 	buenosaires@rladies.org
 
 
 ## Australia
@@ -243,17 +252,6 @@ Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
 - meetup: [https://www.meetup.com/R-Ladies-Lisboa/](https://www.meetup.com/R-Ladies-Lisboa/)
 - twitter: [https://twitter.com/RLadiesLx](https://twitter.com/RLadiesLx)
 - email: lisbon@rladies.org
-
-
-## Argentina
-
-**Buenos Aires** 
-
-Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.vazquez)
-
-- meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
-- twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
-- email: 	buenosaires@rladies.org
 
 
 --------------------------------------------
