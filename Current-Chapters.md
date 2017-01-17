@@ -136,6 +136,26 @@ Goknur Giner (@goknur) and Sepideh Foroutan (@sepideh)
 - twitter: [https://twitter.com/RLadiesAU](https://twitter.com/RLadiesAU)
 - email:
 
+## Brazil
+
+**Rio de Janeiro**
+
+Celina Rebello(@celrebello) and Thais Viana (@thaisviana)
+
+- meetup: 
+- twitter: [https://twitter.com/RLadiesRio](https://twitter.com/RLadiesRio)
+- email: rio@rladies.org
+
+**São Paulo**
+
+Natalia Murgel (@nmurgel) and Haydée Svab (@hsvab)
+
+- meetup: 
+- twitter: 
+- email: 
+
+
+
 
 ## France
 
