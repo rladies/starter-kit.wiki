@@ -200,6 +200,18 @@ Katie Scranton (@kscranto)
 - twitter: [https://twitter.com/RLadiesLA](https://twitter.com/RLadiesLA)
 - email: la@rladies.org
 
+### Connecticut
+
+**Hartford**
+
+Erica Holdridge, Jasmine Dumas
+
+- meetup: [https://www.meetup.com/rladies-connecticut/](https://www.meetup.com/rladies-connecticut/)
+- twitter: 
+- email: 
+
+
+
 ### Idaho
 
 **Moscow**
