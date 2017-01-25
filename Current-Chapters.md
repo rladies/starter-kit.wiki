@@ -63,17 +63,6 @@ Organizer: somewhat inactive, looking for new organizers to help host events
 - email:
 
 
-### Tennessee 
-
-**Nashville**
-
-Jennifer Thompson (@jenniferthompson) and Lucy D'Agostino McGowan (@lucy)
-
-- meetup: [https://www.meetup.com/rladies-nashville/](https://www.meetup.com/rladies-nashville/)
-- twitter: [https://twitter.com/RLadiesNash](https://twitter.com/RLadiesNash)
-- email: nashville@rladies.org
-
-
 ### New York
 
 **New York** 
@@ -105,6 +94,26 @@ Mine Dogucu (@mdogucu)
 - meetup: [https://www.meetup.com/R-Ladies-Columbus/](https://www.meetup.com/R-Ladies-Columbus/)
 - twitter: [https://twitter.com/RLadiesColumbus](https://twitter.com/RLadiesColumbus)
 - email: columbus@rladies.org
+
+### Tennessee 
+
+**Nashville**
+
+Jennifer Thompson (@jenniferthompson) and Lucy D'Agostino McGowan (@lucy)
+
+- meetup: [https://www.meetup.com/rladies-nashville/](https://www.meetup.com/rladies-nashville/)
+- twitter: [https://twitter.com/RLadiesNash](https://twitter.com/RLadiesNash)
+- email: nashville@rladies.org
+
+### Texas
+
+**Austin**
+
+Victoria Valencia
+
+- meetup: 
+- twitter: [https://twitter.com/RLadiesAustin](https://twitter.com/RLadiesAustin)
+- email: 
 
 
 ### Washington D.C.
