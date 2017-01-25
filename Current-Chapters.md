@@ -1,5 +1,185 @@
 The current active chapters of [R-Ladies Global](http://rladies.org) are listed below.  The chapters are grouped by country and the names of the organizers are listed as well.  The @names below indicate usernames in the R-Ladies Slack group (not Twitter handles).
 
+
+## Argentina
+
+**Buenos Aires** 
+
+Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.vazquez)
+
+- meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
+- twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
+- email: 	buenosaires@rladies.org
+
+
+## Australia
+
+**Melbourne** 
+
+Goknur Giner (@goknur) and Sepideh Foroutan (@sepideh)
+
+- meetup: [https://www.meetup.com/R-Ladies-Melbourne/](https://www.meetup.com/R-Ladies-Melbourne/)
+- twitter: [https://twitter.com/RLadiesAU](https://twitter.com/RLadiesAU)
+- email:
+
+**Adelaide**
+
+Marija Dmitrijeva
+
+- meetup: 
+- twitter: 
+- email:
+
+
+
+## Brazil
+
+**Rio de Janeiro**
+
+Celina Rebello(@celrebello) and Thais Viana (@thaisviana)
+
+- meetup: 
+- twitter: [https://twitter.com/RLadiesRio](https://twitter.com/RLadiesRio)
+- email: rio@rladies.org
+
+**São Paulo**
+
+Natalia Murgel (@nmurgel) and Haydée Svab (@hsvab)
+
+- meetup: 
+- twitter: 
+- email: 
+
+
+## France
+
+**Paris** 
+
+Diane Beldame (@diane), Page Piccinini (@pagepiccinini) and 
+Christina Bergmann (@chbergma)
+
+- meetup: [https://www.meetup.com/rladies-paris/](https://www.meetup.com/rladies-paris/)
+- twitter: [https://twitter.com/RLadiesParis](https://twitter.com/RLadiesParis)
+- email: paris@rladies.org
+
+## Germany
+
+**Berlin** 
+
+Christin Zasada (@chrissy_berlin), Noa Tamir (@noa)
+
+- meetup: [https://www.meetup.com/R-Ladies-Berlin/](https://www.meetup.com/R-Ladies-Berlin/)
+- twitter: [https://twitter.com/RLadiesBerlin](https://twitter.com/RLadiesBerlin)
+- email: berlin@rladies.org
+
+## Norway
+
+**Oslo**
+
+Anne Claire Fouilloux
+
+- meetup: 
+- twitter:
+- email: 
+
+
+## Peru
+
+**Lima**
+
+Ivonne Rentería (@irenteria)
+
+- meetup: no meetup page yet, in progress
+- twitter: [https://twitter.com/RLadiesLima](https://twitter.com/RLadiesLima)
+- email:
+
+## Poland
+
+**Warsaw**
+
+Olga Mierzwa-Sulima (@olga)
+
+Currently a subgroup of the Warsaw R Users Group meetup.
+
+- meetup: [http://www.meetup.com/Spotkania-Entuzjastow-R-Warsaw-R-Users-Group-Meetup/](http://www.meetup.com/Spotkania-Entuzjastow-R-Warsaw-R-Users-Group-Meetup/)
+- twitter:
+- email: warsaw@rladies.org
+
+
+## Portugal
+
+**Lisbon** 
+
+Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
+
+- meetup: [https://www.meetup.com/R-Ladies-Lisboa/](https://www.meetup.com/R-Ladies-Lisboa/)
+- twitter: [https://twitter.com/RLadiesLx](https://twitter.com/RLadiesLx)
+- email: lisbon@rladies.org
+
+
+
+## Spain
+
+**Madrid** 
+
+Bea Hernández (@b), Inés Huertas (@ines) and Leticia Martín-Fuertes (@nimbusaeta)
+
+- meetup: [https://www.meetup.com/rladies-madrid/](https://www.meetup.com/rladies-madrid/)
+- twitter: [https://twitter.com/RLadiesMAD](https://twitter.com/RLadiesMAD)
+- email: madrid@rladies.org
+
+
+**Barcelona** 
+
+Maëlle Salmon (@maelle) and Rebeca Huerga (@rebitt)
+
+- meetup: [http://www.meetup.com/rladies-barcelona/](http://www.meetup.com/rladies-barcelona/)
+- twitter: [https://twitter.com/RLadiesBCN](https://twitter.com/RLadiesBCN)
+- email: bcn@rladies.org
+
+**Valencia** 
+
+Lidia Contreras (@liconoc) 
+
+- meetup: They are still working on the organization
+- twitter: [https://twitter.com/RLadiesValencia](https://twitter.com/RLadiesValencia)
+- email: valencia@rladies.org
+
+
+## Taiwan
+
+**Taipei** 
+
+Juyin Tang (@juyin), Chiayi Yen (@chiayiyen) and Ning Chen (@agogomei)
+
+Currently a subgroup of the Taiwan R Users Group meetup.
+
+- facebook: [https://www.facebook.com/groups/twrladies](https://www.facebook.com/groups/twrladies)
+- meetup: [http://www.meetup.com/Taiwan-R/](http://www.meetup.com/Taiwan-R/)
+- twitter: 
+- email: taipei@rladies.org
+
+
+## Turkey
+
+**Istanbul** 
+
+Hazel Kavili (@hazel)
+
+- meetup: [https://www.meetup.com/R-Ladies-Istanbul/](https://www.meetup.com/R-Ladies-Istanbul/)
+- twitter: [https://twitter.com/RLadiesIstanbul](https://twitter.com/RLadiesIstanbul)
+- email: istanbul@rladies.org
+
+**Izmir**
+
+Necla Kayaalp (@nkayaalp)
+
+- meetup: [https://www.meetup.com/R-Ladies-%C4%B0zmiR/](https://www.meetup.com/R-Ladies-%C4%B0zmiR/)
+- twitter: [https://twitter.com/RLadiesIzmir](https://twitter.com/RLadiesIzmir)
+- email: izmir@rladies.org
+
+
+
 ## USA 
 
 ### California
@@ -134,184 +314,6 @@ Chiin-Rui Tan (@chiin), Alice Daish (@adaish), Claudia Vitolo (@claudia), Hannah
 - meetup: [https://www.meetup.com/rladies-london/](https://www.meetup.com/rladies-london/)
 - twitter: [https://twitter.com/RLadiesLondon](https://twitter.com/RLadiesLondon)
 - email: london@rladies.org
-
-## Argentina
-
-**Buenos Aires** 
-
-Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.vazquez)
-
-- meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
-- twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
-- email: 	buenosaires@rladies.org
-
-
-## Australia
-
-**Melbourne** 
-
-Goknur Giner (@goknur) and Sepideh Foroutan (@sepideh)
-
-- meetup: [https://www.meetup.com/R-Ladies-Melbourne/](https://www.meetup.com/R-Ladies-Melbourne/)
-- twitter: [https://twitter.com/RLadiesAU](https://twitter.com/RLadiesAU)
-- email:
-
-**Adelaide**
-
-Marija Dmitrijeva
-
-- meetup: 
-- twitter: 
-- email:
-
-
-
-## Brazil
-
-**Rio de Janeiro**
-
-Celina Rebello(@celrebello) and Thais Viana (@thaisviana)
-
-- meetup: 
-- twitter: [https://twitter.com/RLadiesRio](https://twitter.com/RLadiesRio)
-- email: rio@rladies.org
-
-**São Paulo**
-
-Natalia Murgel (@nmurgel) and Haydée Svab (@hsvab)
-
-- meetup: 
-- twitter: 
-- email: 
-
-
-## France
-
-**Paris** 
-
-Diane Beldame (@diane), Page Piccinini (@pagepiccinini) and 
-Christina Bergmann (@chbergma)
-
-- meetup: [https://www.meetup.com/rladies-paris/](https://www.meetup.com/rladies-paris/)
-- twitter: [https://twitter.com/RLadiesParis](https://twitter.com/RLadiesParis)
-- email: paris@rladies.org
-
-## Germany
-
-**Berlin** 
-
-Christin Zasada (@chrissy_berlin), Noa Tamir (@noa)
-
-- meetup: [https://www.meetup.com/R-Ladies-Berlin/](https://www.meetup.com/R-Ladies-Berlin/)
-- twitter: [https://twitter.com/RLadiesBerlin](https://twitter.com/RLadiesBerlin)
-- email: berlin@rladies.org
-
-## Norway
-
-**Oslo**
-
-Anne Claire Fouilloux
-
-- meetup: 
-- twitter:
-- email: 
-
-
-## Peru
-
-**Lima**
-
-Ivonne Rentería (@irenteria)
-
-- meetup: no meetup page yet, in progress
-- twitter: [https://twitter.com/RLadiesLima](https://twitter.com/RLadiesLima)
-- email:
-
-
-## Spain
-
-**Madrid** 
-
-Bea Hernández (@b), Inés Huertas (@ines) and Leticia Martín-Fuertes (@nimbusaeta)
-
-- meetup: [https://www.meetup.com/rladies-madrid/](https://www.meetup.com/rladies-madrid/)
-- twitter: [https://twitter.com/RLadiesMAD](https://twitter.com/RLadiesMAD)
-- email: madrid@rladies.org
-
-
-**Barcelona** 
-
-Maëlle Salmon (@maelle) and Rebeca Huerga (@rebitt)
-
-- meetup: [http://www.meetup.com/rladies-barcelona/](http://www.meetup.com/rladies-barcelona/)
-- twitter: [https://twitter.com/RLadiesBCN](https://twitter.com/RLadiesBCN)
-- email: bcn@rladies.org
-
-**Valencia** 
-
-Lidia Contreras (@liconoc) 
-
-- meetup: They are still working on the organization
-- twitter: [https://twitter.com/RLadiesValencia](https://twitter.com/RLadiesValencia)
-- email: valencia@rladies.org
-
-
-## Taiwan
-
-**Taipei** 
-
-Juyin Tang (@juyin), Chiayi Yen (@chiayiyen) and Ning Chen (@agogomei)
-
-Currently a subgroup of the Taiwan R Users Group meetup.
-
-- facebook: [https://www.facebook.com/groups/twrladies](https://www.facebook.com/groups/twrladies)
-- meetup: [http://www.meetup.com/Taiwan-R/](http://www.meetup.com/Taiwan-R/)
-- twitter: 
-- email: taipei@rladies.org
-
-
-## Turkey
-
-**Istanbul** 
-
-Hazel Kavili (@hazel)
-
-- meetup: [https://www.meetup.com/R-Ladies-Istanbul/](https://www.meetup.com/R-Ladies-Istanbul/)
-- twitter: [https://twitter.com/RLadiesIstanbul](https://twitter.com/RLadiesIstanbul)
-- email: istanbul@rladies.org
-
-**Izmir**
-
-Necla Kayaalp (@nkayaalp)
-
-- meetup: [https://www.meetup.com/R-Ladies-%C4%B0zmiR/](https://www.meetup.com/R-Ladies-%C4%B0zmiR/)
-- twitter: [https://twitter.com/RLadiesIzmir](https://twitter.com/RLadiesIzmir)
-- email: izmir@rladies.org
-
-
-## Poland
-
-**Warsaw**
-
-Olga Mierzwa-Sulima (@olga)
-
-Currently a subgroup of the Warsaw R Users Group meetup.
-
-- meetup: [http://www.meetup.com/Spotkania-Entuzjastow-R-Warsaw-R-Users-Group-Meetup/](http://www.meetup.com/Spotkania-Entuzjastow-R-Warsaw-R-Users-Group-Meetup/)
-- twitter:
-- email: warsaw@rladies.org
-
-
-## Portugal
-
-**Lisbon** 
-
-Andreia Carlos (@andreia.carlos), Carolina Frias (@carolinafrias)
-
-- meetup: [https://www.meetup.com/R-Ladies-Lisboa/](https://www.meetup.com/R-Ladies-Lisboa/)
-- twitter: [https://twitter.com/RLadiesLx](https://twitter.com/RLadiesLx)
-- email: lisbon@rladies.org
-
 
 --------------------------------------------
 
