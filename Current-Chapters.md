@@ -147,6 +147,16 @@ Goknur Giner (@goknur) and Sepideh Foroutan (@sepideh)
 - twitter: [https://twitter.com/RLadiesAU](https://twitter.com/RLadiesAU)
 - email:
 
+**Adelaide**
+
+Marija Dmitrijeva
+
+- meetup: 
+- twitter: 
+- email:
+
+
+
 ## Brazil
 
 **Rio de Janeiro**
