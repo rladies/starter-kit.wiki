@@ -20,6 +20,17 @@ Katie Scranton (@kscranto)
 - twitter: [https://twitter.com/RLadiesLA](https://twitter.com/RLadiesLA)
 - email: la@rladies.org
 
+### Idaho
+
+**Moscow**
+
+Adrienne Marshall
+
+- meetup: 
+- twitter: 
+- email: 
+
+
 ### Iowa
 
 **Ames**
@@ -155,8 +166,6 @@ Natalia Murgel (@nmurgel) and Haydée Svab (@hsvab)
 - email: 
 
 
-
-
 ## France
 
 **Paris** 
@@ -177,6 +186,17 @@ Christin Zasada (@chrissy_berlin), Noa Tamir (@noa)
 - meetup: [https://www.meetup.com/R-Ladies-Berlin/](https://www.meetup.com/R-Ladies-Berlin/)
 - twitter: [https://twitter.com/RLadiesBerlin](https://twitter.com/RLadiesBerlin)
 - email: berlin@rladies.org
+
+## Norway
+
+**Oslo**
+
+Anne Claire Fouilloux
+
+- meetup: 
+- twitter:
+- email: 
+
 
 ## Peru
 
