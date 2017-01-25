@@ -101,7 +101,7 @@ Mine Dogucu (@mdogucu)
 Kelly Obriant (@kellyo) and Pri Oberoi (@prioberoi)
 
 - meetup: [https://www.meetup.com/rladies-dc/](https://www.meetup.com/rladies-dc)
-- twitter: 
+- twitter: [https://twitter.com/RLadiesDC](https://twitter.com/RLadiesDC)
 - email: dc@rladies.org
 
 
