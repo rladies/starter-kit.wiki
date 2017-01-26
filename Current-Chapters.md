@@ -51,6 +51,18 @@ Natalia Murgel (@nmurgel) and Haydée Svab (@hsvab)
 - email: 
 
 
+## Canada
+
+**Ontario**
+
+Thea Knowles
+
+- meetup: [https://www.meetup.com/rladies-ldnont/](https://www.meetup.com/rladies-ldnont/)
+- twitter: [https://twitter.com/RLadiesLdnOnt](https://twitter.com/RLadiesLdnOnt)
+- email: 
+
+
+
 ## France
 
 **Paris** 
