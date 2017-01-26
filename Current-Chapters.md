@@ -95,6 +95,17 @@ Zsuzsanna SZABÓ
 - twitter: [https://twitter.com/RLadiesBudapest](https://twitter.com/RLadiesBudapest)
 - email:
 
+## Ireland
+
+**Dublin**
+
+Christin Zasada, Jo Nieć
+
+- meetup: [https://www.meetup.com/R-Ladies-Dublin/](https://www.meetup.com/R-Ladies-Dublin/)
+- twitter: [https://twitter.com/RLadiesDublin](https://twitter.com/RLadiesDublin)
+- email:
+
+
 
 ## Norway
 
