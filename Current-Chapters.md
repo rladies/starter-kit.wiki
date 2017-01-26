@@ -242,7 +242,7 @@ Katie Scranton (@kscranto)
 Erica Holdridge, Jasmine Dumas
 
 - meetup: [https://www.meetup.com/rladies-connecticut/](https://www.meetup.com/rladies-connecticut/)
-- twitter: 
+- twitter: [https://twitter.com/RLadiesCT](https://twitter.com/RLadiesCT)
 - email: 
 
 
