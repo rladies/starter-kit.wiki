@@ -362,6 +362,14 @@ Chiin-Rui Tan (@chiin), Alice Daish (@adaish), Claudia Vitolo (@claudia), Hannah
 - twitter: [https://twitter.com/RLadiesLondon](https://twitter.com/RLadiesLondon)
 - email: london@rladies.org
 
+**Manchester**
+
+Tatjana Kecojevic
+
+- meetup: 
+- twitter: [https://twitter.com/RLadiesManchest](https://twitter.com/RLadiesManchest)
+- email: 
+
 --------------------------------------------
 
 ## Meetup account ownership
