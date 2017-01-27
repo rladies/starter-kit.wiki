@@ -93,6 +93,7 @@ Christin Zasada (@chrissy_berlin), Noa Tamir (@noa)
 
 - meetup: [https://meetup.com/R-Ladies-Budapest/](https://meetup.com/R-Ladies-Budapest/)
 - twitter: [https://twitter.com/RLadiesBudapest](https://twitter.com/RLadiesBudapest)
+- facebook: [https://www.facebook.com/RLadiesBudapest/](https://www.facebook.com/RLadiesBudapest/)
 - email: budapest@rladies.org
 
 ## Ireland
