@@ -89,11 +89,11 @@ Christin Zasada (@chrissy_berlin), Noa Tamir (@noa)
 
 **Budapest**
 
-Zsuzsanna SZABÓ
+Ágnes Salánki, Eszter Windhager-Pokol, Zsuzsanna Szabó
 
-- meetup: 
+- meetup: [https://www.meetup.com/R-Ladies-Budapest/](https://www.meetup.com/R-Ladies-Budapest/)
 - twitter: [https://twitter.com/RLadiesBudapest](https://twitter.com/RLadiesBudapest)
-- email:
+- email: budapest@rladies.org
 
 ## Ireland
 
