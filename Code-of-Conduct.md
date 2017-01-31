@@ -63,6 +63,7 @@ If a participant engages in harassing behavior, the Founding Members may take an
 This policy is licensed under the Creative Commons Zero license.
 
 # Spanish
+
 En la comunidad R-Ladies los puestos de responsabilidad como speakers y orientadoras son exclusivamente para mujeres, aún así la asistencia a las reuniones está abierta a gente de todos los géneros. 
 Siempre se dará prioridad a la participación femenina ya que este grupo nació con la intención de animar y apoyar a mujeres en los trabajos STEM (Science, Technology, Engineering & Math) y en la comunidad de R por lo que las organizadoras de R-Ladies tienen la responsabilidad y el derecho de tomar las acciones oportunas para salvaguardar los intereses de la comunidad. 
 
@@ -79,55 +80,43 @@ Los participantes en R-Ladies deben conocer, ser responsables y respetar las reg
 El acoso incluye:
 
 * Comentarios ofensivos relacionados con género, identidad y expresión de género, orientación sexual, discapacidad, enfermedad mental, neuro (a) tipicidad, apariencia física, tamaño corporal, edad, raza o religión.
-
 * Comentarios no deseados sobre las opciones y prácticas de estilo de vida de una persona, incluyendo aquellos relacionados con alimentos, salud, crianza de los hijos, drogas y empleo.
-
-* Deliberación de malentendido o uso de nombres "muertos" o rechazados.
-
+* Deliberadamente referirse equivocadamente al género de alguien o uso de nombres "muertos" o despectivos.
 * Imágenes o comportamientos sexuales gratuitos o fuera de tema en espacios donde no son apropiados.
-
 * Contacto físico y contacto físico simulado (por ejemplo, descripciones textuales como "* hug *" o "* backrub *")  sin consentimiento o después de una solicitud de detención. 
-
 * Amenazas de violencia
-
-* Incitación a la violencia hacia cualquier individuo, incluyendo el alentar a una persona a suicidarse o agredirse a sí mismo.
-
+* Incitación a la violencia hacia cualquier individuo, incluyendo el alentar a una persona a suicidarse o agredirse a sí misma.
 * Intimidación deliberada
-
-* Acechando o siguiendo de forma que pueda ser intimidador para otra persona.
-
-* Acosando mediante fotografías o grabaciones, incluyendo registro de actividad en línea para propósitos de acoso.
-
+* Acechamiento o seguimiento de forma que pueda ser intimidatorio para otra persona.
+* Acoso mediante fotografías o grabaciones, incluyendo registro de actividad en línea con el propósito de acosar.
 * Interrupción sostenida del debate y/o discusiones.
-
 * Atención sexual no deseada.
-
 * Patrón de contacto social inapropiado, como solicitar / asumir niveles inadecuados de intimidad con otros.
-
 * Continuación de la comunicación uno-a-uno después de las solicitudes de cesación.
+* Deliberadamente "publicar" cualquier aspecto de la identidad de una persona sin su consentimiento, salvo cuando sea necesario para proteger a las personas vulnerables de abuso intencional.
+* Publicación de una comunicación privada no hostigadora. 
 
-* Deliberar "salida" de cualquier aspecto de la identidad de una persona sin su consentimiento, salvo cuando sea necesario para proteger a las personas vulnerables de abuso intencional.
-
-* Publicación de una comunicación privada no hostigadora. R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de las personas privilegiadas. Los miembros fundadores no actuarán sobre las quejas relativas a:
+R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de las personas privilegiadas. Los miembros fundadores no actuarán sobre las quejas relativas a:
 
 * Los "inversos", como el racismo inverso, el sexismo inverso y la cisfobia.
-
-* La comunicación razonable de los límites, como "déjame en paz", o “No estoy hablando de esto contigo".
-
-* Comunicándolo en un "tono" que no se encuentra agradable.
-
-* Criticando comportamientos o suposiciones racistas, sexistas, cissexistas o opresivas. Reporte
+* La comunicación razonable de los límites, como "déjame en paz", o “No estoy hablando de ésto contigo".
+* La comunicación en un "tono" que pueda parecer no agradable.
+* Crítica a comportamientos o suposiciones racistas, sexistas, cissexistas o opresivas.
 
 ### Reportar
 
-Si estás siendo acosado por un miembro / invitado / participante de / en R-Ladies, tenga en cuenta que alguien más está siendo acosado, o tiene cualquier otra preocupación, por favor póngase en contacto con los miembros fundadores a través de reporting@rladies.org. Las incidencias locales serán manejadas junto con los organizadores locales. Si la persona que lo está acosando está en el equipo, ellos rehusarán resolver su incidente. Responderemos tan pronto como podamos. Este código de conducta se aplica a los espacios de R-Ladies, pero si usted está siendo acosado por un miembro / invitado / participante de R-Ladies fuera de nuestros espacios, también queremos saberlo. Tomaremos en serio todos los informes de buena fe de acoso de los miembros de R-Ladies, especialmente de los 5 miembros fundadores. Esto incluye el acoso fuera de nuestros espacios y sea cuál sea el momento. Los miembros fundadores se reservan el derecho de excluir a las personas de R-Ladies sobre la base de su comportamiento pasado, incluyendo el comportamiento fuera de R-Ladies espacios y el comportamiento hacia las personas que no están en R-Ladies.
+Si estás siendo acosado por un miembro/invitado/participante de R-Ladies, o notas que alguien más está siendo acosado, o tienes cualquier otra preocupación, por favor ponte en contacto con los miembros fundadores a través de reporting@rladies.org. Las incidencias locales serán manejadas junto con las organizadoras locales. Si la persona que te está acosando está en el equipo, ella se recusará de manejar tu incidente. Responderemos tan pronto como podamos. 
 
-Con el fin de proteger a los voluntarios contra el abuso y el agotamiento que este podría generar, nos reservamos el derecho de rechazar cualquier informe que creamos haber sido hecho de mala fe. Los informes destinados a silenciar las críticas legítimas pueden ser eliminados sin respuesta. Respetaremos las solicitudes de confidencialidad con el propósito de proteger a las víctimas de abuso. A nuestra discreción, podemos nombrar públicamente a una persona sobre quien hemos recibido quejas de acoso, o advertir privadamente a terceros acerca de ellos, si creemos que hacerlo aumentará la seguridad de los miembros de R-Ladies o del público en general. No nombraremos víctimas de acoso sin su consentimiento.
+Este código de conducta se aplica a los espacios de R-Ladies, pero si usted está siendo acosado por un miembro/invitado/participante de R-Ladies fuera de nuestros espacios, también queremos saberlo. Tomaremos en serio todos los informes de buena fe de acoso de los miembros de R-Ladies, especialmente de los 5 miembros fundadores. Esto incluye el acoso fuera de nuestros espacios y sea cual sea el momento. Los miembros fundadores se reservan el derecho de excluir a las personas de R-Ladies sobre la base de su comportamiento pasado, incluyendo el comportamiento fuera de los espacios de R-Ladies y hacia las personas que no están en R-Ladies.
+
+Con el fin de proteger a los voluntarios contra el abuso y el agotamiento que este podría generar, nos reservamos el derecho de rechazar cualquier informe que creamos haber sido hecho de mala fe. Los informes destinados a silenciar las críticas legítimas pueden ser eliminados sin respuesta. 
+
+Respetaremos las solicitudes de confidencialidad con el propósito de proteger a las víctimas de abuso. A nuestra discreción, podemos nombrar públicamente a una persona sobre quien hemos recibido quejas de acoso, o advertir privadamente a terceros acerca de ellos, si creemos que hacerlo aumentará la seguridad de los miembros de R-Ladies o del público en general. No nombraremos víctimas de acoso sin su consentimiento.
 
 ### Consecuencias
 
-Se espera que los participantes pidan detener cualquier comportamiento de acoso que cumplan de inmediato.
+Se espera que los participantes a los que se les pida detener cualquier comportamiento de acoso, cumplan de inmediato.
 
-Si un participante comete un comportamiento de acoso, los miembros fundadores podrán tomar cualquier acción que consideren apropiada, incluyendo la expulsión de todos los espacios de R-Ladies y la identificación del participante como acosador a otros miembros de R-Ladies o al público en general.
+Si un participante se involucra en un comportamiento de acoso, los miembros fundadores podrán tomar cualquier acción que consideren apropiada, incluyendo la expulsión de todos los espacios de R-Ladies y la identificación del participante como acosador frente a otros miembros de R-Ladies o al público en general.
 
-Esta política se encuentra bajo licencia Creative Commons Zero.
+Esta política se encuentra bajo la licencia Creative Commons Zero.
