@@ -71,7 +71,7 @@ Siempre se dará prioridad a la participación femenina ya que este grupo nació
 
 R-Ladies se dedica a proporcionar una experiencia libre de acoso para todos. Desde R-Ladies no toleramos el acoso de los participantes en ninguna de las formas posibles.
 
-Este código de conducta aplica en todos los espacios de participación de R-Ladies, incluyendo reuniones, Twitter, Slack, listas de correo, tanto online como offline. Cualquier persona que viole este código de conducta deberá ser sancionado o expulsado de estos espacios a discreción de los miembros fundadores.
+Este código de conducta aplica en todos los espacios de participación de R-Ladies, incluyendo reuniones, Twitter, Slack, listas de correo, tanto online como offline. Cualquier persona que viole este código de conducta deberá ser sancionada o expulsada de estos espacios a discreción de los miembros fundadores.
 
 Algunos espacios de R-Ladies pueden tener reglas de conducta adicionales, las cuales serán de libre acceso y estarán disponibles para los participantes.
 
@@ -81,9 +81,9 @@ El acoso incluye:
 
 * Comentarios ofensivos relacionados con género, identidad y expresión de género, orientación sexual, discapacidad, enfermedad mental, neuro (a) tipicidad, apariencia física, tamaño corporal, edad, raza o religión.
 * Comentarios no deseados sobre las opciones y prácticas de estilo de vida de una persona, incluyendo aquellos relacionados con alimentos, salud, crianza de los hijos, drogas y empleo.
-* Deliberadamente referirse equivocadamente al género de alguien o uso de nombres "muertos" o despectivos.
+* Deliberadamente referirse de forma equivocada al género de alguien, o uso de nombres "muertos" o despectivos.
 * Imágenes o comportamientos sexuales gratuitos o fuera de tema en espacios donde no son apropiados.
-* Contacto físico y contacto físico simulado (por ejemplo, descripciones textuales como "* hug *" o "* backrub *")  sin consentimiento o después de una solicitud de detención. 
+* Contacto físico y contacto físico simulado (por ejemplo, descripciones textuales como "*abrazo*" o "*masaje*")  sin consentimiento o después de una solicitud de detención. 
 * Amenazas de violencia
 * Incitación a la violencia hacia cualquier individuo, incluyendo el alentar a una persona a suicidarse o agredirse a sí misma.
 * Intimidación deliberada
@@ -91,7 +91,7 @@ El acoso incluye:
 * Acoso mediante fotografías o grabaciones, incluyendo registro de actividad en línea con el propósito de acosar.
 * Interrupción sostenida del debate y/o discusiones.
 * Atención sexual no deseada.
-* Patrón de contacto social inapropiado, como solicitar / asumir niveles inadecuados de intimidad con otros.
+* Patrón de contacto social inapropiado, como solicitar/asumir niveles inadecuados de intimidad con otros.
 * Continuación de la comunicación uno-a-uno después de las solicitudes de cesación.
 * Deliberadamente "publicar" cualquier aspecto de la identidad de una persona sin su consentimiento, salvo cuando sea necesario para proteger a las personas vulnerables de abuso intencional.
 * Publicación de una comunicación privada no hostigadora. 
