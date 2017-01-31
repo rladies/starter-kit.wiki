@@ -64,7 +64,7 @@ This policy is licensed under the Creative Commons Zero license.
 
 # Spanish
 En la comunidad R-Ladies los puestos de responsabilidad como speakers y orientadoras son exclusivamente para mujeres, aún así la asistencia a las reuniones está abierta a gente de todos los géneros. 
-Siempre se dará prioridad a la participación femenina ya que este grupo nació con la intención de animar y apoyar a mujeres en los trabajos STEM (Science, Technology, Engineering & Math) y en la comunidad de R por lo que las organizadoras de R-Ladies Barcelona tienen la responsabilidad y el derecho de tomar las acciones oportunas para salvaguardar los intereses de la comunidad. 
+Siempre se dará prioridad a la participación femenina ya que este grupo nació con la intención de animar y apoyar a mujeres en los trabajos STEM (Science, Technology, Engineering & Math) y en la comunidad de R por lo que las organizadoras de R-Ladies tienen la responsabilidad y el derecho de tomar las acciones oportunas para salvaguardar los intereses de la comunidad. 
 
 ### Código de conducta
 
