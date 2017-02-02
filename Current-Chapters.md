@@ -9,6 +9,7 @@ Laura Acion (@lacion), Paloma Rojas (@palolili) and Daniela Vazquez (@daniela.va
 
 - meetup: [https://www.meetup.com/rladies-buenos-aires/](https://www.meetup.com/rladies-buenos-aires/)
 - twitter: [https://twitter.com/RLadiesBA](https://twitter.com/RLadiesBA)
+- facebook: [https://www.facebook.com/RladiesBA/](https://www.facebook.com/RladiesBA/)
 - email: 	buenosaires@rladies.org
 
 
