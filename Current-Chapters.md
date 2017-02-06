@@ -27,7 +27,7 @@ Goknur Giner (@goknur) and Sepideh Foroutan (@sepideh)
 
 Marija Dmitrijeva
 
-- meetup: 
+- meetup: [https://www.meetup.com/rladies-adelaide/](https://www.meetup.com/rladies-adelaide/)
 - twitter: 
 - email:
 
