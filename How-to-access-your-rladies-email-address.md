@@ -49,4 +49,34 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 5. Finally click on 'Add account'.
 
 
-### Outlook (ToDo)
+### Outlook 
+1. Go to your Microsoft account (ej: hotmail, msn, outlook,etc), then click on the **Configuración** (el engranaje)/Settings (the gear) icon on the top-right corner and select **Cuentas conectadas/Connected accounts**  ![Setting -> Connected accounts](https://github.com/rladies/starter-kit/blob/master/figures/outlook1.png)
+
+2. Choose **Other email accounts/Otras cuentas de correo electrónico**.![Another mail account](https://github.com/rladies/starter-kit/blob/master/figures/outllok2.png)
+
+3. On the Connect your email account page, enter your full name, email address and password as shown in the screenshot below. Also select the option **Configurar manualmente las opciones de la cuenta (cuenta POP, IMAP o Solo envío)** and then click **Aceptar/OK**![Full name, emal address ans password](https://github.com/rladies/starter-kit/blob/master/figures/outlook3.png)
+
+4. Choose **Configuración de conexión de IMAP o SMTP/Setting IMAP or SMTP connection** and click **Aceptar/OK**![Select IMAP or SMTP](https://github.com/rladies/starter-kit/blob/master/figures/outlook4.png)
+
+5. At the **Nueva conexión de cuenta IMAP/New IMAP account connection** page, enter the email address of the account you're connecting in the Email address box. In the User name box, enter the email address again, and then enter your email password in the Password box as shown in the screenshot below.
+
+![Account information](https://github.com/rladies/starter-kit/blob/master/figures/outlook5.png)
+
+6. In the **Server Information/Información del Servidor** section use this data
+
+    - Incoming IMAP server/Servidor entrante (IMAP):  mail.rladies.org
+    
+    - Incoming server port/Puerto de servidor entrante: 143
+
+    - Authentication/Autenticación: Basic/Básica
+
+    - Encryption/Cifrado: TLS
+
+and click **Aceptar/OK**
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/outlook6.png)
+
+7. Outlook shows a message  telling us that the account was successfully connected. Click **Aceptar/OK**. You see the account as in the screenshot below.
+![Account conected](https://github.com/rladies/starter-kit/blob/master/figures/outlook7.png)
+
+
