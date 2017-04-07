@@ -52,18 +52,23 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 ### Outlook
 
 1. Go to your Microsoft account (e.g.: hotmail, msn, outlook,etc), then click on the **Settings** (the gear)/**Configuración** (el engranaje) icon on the top-right corner and select **Connected accounts/Cuentas conectadas**
+
 ![Setting -> Connected accounts](https://github.com/rladies/starter-kit/blob/master/figures/outlook1.png)
 
 2. Choose **Other email accounts/Otras cuentas de correo electrónico**.
+
 ![Another mail account](https://github.com/rladies/starter-kit/blob/master/figures/outllok2.png)
 
 3. On the _Connect your email account_ page, enter your full name, email address and password as shown in the screenshot below. Also select the option **Manual configuration/Configurar manualmente las opciones de la cuenta (cuenta POP, IMAP o Solo envío)** and then click **OK/Aceptar**
+
 ![Full name, emal address ans password](https://github.com/rladies/starter-kit/blob/master/figures/outlook3.png)
 
 4. Choose **Setting IMAP or SMTP connection/Configuración de conexión de IMAP o SMTP** and click **OK/Aceptar**
+
 ![Select IMAP or SMTP](https://github.com/rladies/starter-kit/blob/master/figures/outlook4.png)
 
 5. At the **New IMAP account connection/Nueva conexión de cuenta IMAP** page, enter the email address of the account you're connecting in the email address box. In the user name box, enter the email address again, and then enter your email password in the Password box as shown in the screenshot below.
+
 ![Account information](https://github.com/rladies/starter-kit/blob/master/figures/outlook5.png)
 
 6. In the **Server Information/Información del Servidor** section use these data
@@ -77,9 +82,11 @@ You can access your personal email name@rladies.org via webmail and/or an email 
     - Encryption/Cifrado: TLS
 
 and click **OK/Aceptar**
+
 ![](https://github.com/rladies/starter-kit/blob/master/figures/outlook6.png)
 
 7. Outlook shows a message telling you that the account was successfully connected. Click **OK/Aceptar**. You see the account as in the screenshot below.
+
 ![Account conected](https://github.com/rladies/starter-kit/blob/master/figures/outlook7.png)
 
 
