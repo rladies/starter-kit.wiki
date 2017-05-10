@@ -38,16 +38,39 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 
 ### Gmail
 
-1. Go to your gmail account, then click on the Settings (cog) icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
+1. Go to your gmail account, then click on the Settings (cog) icon on the top-right corner. 
 
-2. Select the Account & Import, then click on 'Add another email address that you own' (Send mail as section)![](https://github.com/rladies/starter-kit/blob/master/figures/gmail2.png)
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
 
-3. Insert you name and email address, then click on 'Next step' ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail3.png)
+2. Select the Account & Import, then click on 'Add another email address that you own' (Send mail as section)
 
-4. Insert SMTP (mail.rladies.org), port (587), username (here you should enter the entire email address!!!), password and select 'secure connection using TLS'. ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail4.png)
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail2.png)
+
+3. Insert your name and email address, then click on 'Next step'. 
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail3.png)
+
+4. Insert SMTP (mail.rladies.org), port (587), username (here you should enter the entire email address!!!), password and select 'secure connection using TLS'. 
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail4.png)
 
 5. Finally click on 'Add account'.
 
+6. On the same screen as 2, Account & Import, now click on 'Add a mail account' (Check mail from other accounts section). 
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail5.png)
+
+7. Insert your email address, then click on 'Next'. 
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail6.png)
+
+8. Select 'Import emails from my other account (POP3)', then click 'Next'. 
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail7.png)
+
+8. Insert username (here you should enter the entire email address!!!), password and select your preferences. 
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail8.png)
+
+9. Finally click on 'Add account'.
 
 ### Outlook
 
