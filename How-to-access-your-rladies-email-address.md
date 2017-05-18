@@ -4,7 +4,9 @@ You can access your personal email name@rladies.org via webmail and/or an email 
 
 1. Go to [https://webmail.dreamhost.com](https://webmail.dreamhost.com/)  
 
+2. Enter your email address and password, as in the screenshot below ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail.png)
 
+3. Your mail box looks will look like this ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail_in.png)
   
 ### Thunderbird
 
