@@ -9,7 +9,7 @@ The R-Ladies is a fast-growing community and there is probably an active group i
 3. Here are few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
 4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct).
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
-6. [Claiming expenses]() 
+6. [Claiming expenses](https://github.com/rladies/starter-kit/wiki/Expenses) 
 7. [Further Ideas](https://github.com/rladies/starter-kit/wiki/Further-Ideas)
 
 
