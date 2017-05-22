@@ -24,8 +24,8 @@ To submit expenses, please send an email to the Treasurers team with the followi
 
 You can send a request for reimbursement anytime, however, beware that requests will be collated and submitted to the funding body once a month (usually, the last week of each month).
 If the detail you provide is incomplete we will get in touch with you for more information. If you fail to provide information and/or the information you provide is erroneous, we reserve the right not to reimburse your expenses. Therefore, please, take extra care when submitting a claim.
-If no problems arise, the reimbursement will be issued within 2 weeks and should reach your bank account in few more days.
+If no problems arise, the reimbursement will be issued within few weeks and should reach your bank account in few more days.
 
 ## Any questions?
 
-Should you have any questions, do not hesitate to contact the Treasurers team (claudia@rladies.org - this is temporary, we will soon have a dedicated email address). 
+Should you have any questions, do not hesitate to contact the Treasurers team (finance@rladies.org). 
