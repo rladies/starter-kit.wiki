@@ -42,7 +42,7 @@
 #### Slack
 
 * To join the [global Slack](http://r-ladies.slack.com) please send an e-mail to
-  slack@rladies.org.
+  slack@rladies.org (only organizers and co-organizers)
 * Please add your city or chapter to your Slack profile.  
 * You can create a channel on the global Slack for communication within your chapter,
   e.g., #rladies-san-francisco.
