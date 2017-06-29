@@ -1,8 +1,8 @@
 #### E-Mail
 
-* You can get your personal email name@rladies.org and one for your chapter, e.g.,
-  boston@rladies.org, which forwards to all organisers of a chapter.
-  Erin (erin@rladies.org) can create those for you.
+* You can get your personal email name [at] rladies [dot] org and one for your chapter, e.g.,
+  boston [at] rladies [dot] org, which forwards to all organisers of a chapter.
+  Erin (erin [at] rladies [dot] org) can create those for you.
 * Set-up an email client: see instructions [here](https://github.com/rladies/starter-kit/wiki/How-to-access-your-rladies-email-address)
 
 
