@@ -46,7 +46,7 @@ R-Ladies prioritizes marginalized people's safety over privileged people's comfo
 
 ### Reporting
 
-If you are being harassed by a member/guest/participant of/at R-Ladies, notice that someone else is being harassed, or have any other concerns, please contact the Founding Members via reporting@rladies.org. Local incidences will be handled together with the local organisers. If the person who is harassing you is on the team, they will recuse themselves from handling your incident. We will respond as promptly as we can.
+If you are being harassed by a member/guest/participant of/at R-Ladies, notice that someone else is being harassed, or have any other concerns, please contact the Founding Members via reporting [at] rladies [dot] org. Local incidences will be handled together with the local organisers. If the person who is harassing you is on the team, they will recuse themselves from handling your incident. We will respond as promptly as we can.
 
 This code of conduct applies to R-Ladies spaces, but if you are being harassed by a member/guest/participant of/at R-Ladies outside our spaces, we still want to know about it. We will take all good-faith reports of harassment by R-Ladies members, especially the Founding Members, seriously. This includes harassment outside our spaces and harassment that took place at any point in time. The Founding Members reserve the right to exclude people from R-Ladies based on their past behavior, including behavior outside R-Ladies spaces and behavior towards people who are not in R-ladies.
 
@@ -106,7 +106,7 @@ R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de 
 
 ### Reportar
 
-Si estás siendo acosado por un miembro/invitado/participante de R-Ladies, o notas que alguien más está siendo acosado, o tienes cualquier otra preocupación, por favor ponte en contacto con los miembros fundadores a través de reporting@rladies.org. Las incidencias locales serán manejadas junto con las organizadoras locales. Si la persona que te está acosando está en el equipo, ella se recusará de manejar tu incidente. Responderemos tan pronto como podamos. 
+Si estás siendo acosado por un miembro/invitado/participante de R-Ladies, o notas que alguien más está siendo acosado, o tienes cualquier otra preocupación, por favor ponte en contacto con los miembros fundadores a través de reporting [at] rladies [dot] org. Las incidencias locales serán manejadas junto con las organizadoras locales. Si la persona que te está acosando está en el equipo, ella se recusará de manejar tu incidente. Responderemos tan pronto como podamos. 
 
 Este código de conducta se aplica a los espacios de R-Ladies, pero si usted está siendo acosado por un miembro/invitado/participante de R-Ladies fuera de nuestros espacios, también queremos saberlo. Tomaremos en serio todos los informes de buena fe de acoso de los miembros de R-Ladies, especialmente de los 5 miembros fundadores. Esto incluye el acoso fuera de nuestros espacios y sea cual sea el momento. Los miembros fundadores se reservan el derecho de excluir a las personas de R-Ladies sobre la base de su comportamiento pasado, incluyendo el comportamiento fuera de los espacios de R-Ladies y hacia las personas que no están en R-Ladies.
 
