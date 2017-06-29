@@ -22,8 +22,7 @@
 
 #### Twitter
 
-* Local Twitter handle (optional) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group ame (above).  
-* If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).
+* Local Twitter handle (optional, but encouraged!) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group name (above). If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).
 
 #### GitHub
 
