@@ -10,7 +10,7 @@ If you wish to get reimbursed a different type of expense, please contact the **
 
 ## How to submit expenses
 
-To submit expenses, please fill in the [Wire Form](LF\ Wire\ Instructions.pdf) and send it via email to the **finance team** with the following details:
+To submit expenses, please fill in the [Wire Form](LF_Wire_Instructions.pdf) and send it via email to the **finance team** with the following details:
 - Name and surname of the claimant (as appear on bank account);
 - Home address of the claimant;
 - Bank account details of the claimant:
