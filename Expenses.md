@@ -4,20 +4,22 @@ Subject to availability of funding, expenses to get an RLadies chapter up and ru
 
 As a matter of priority we are currently reimbursing the following:
 - Meetup.com subscription fees;
-- Webstite registration and hosting fees.
+- Website registration and hosting fees.
 
 If you wish to get reimbursed a different type of expense, please contact the **finance team** (see email address below).
 
 ## How to submit expenses
 
-To submit expenses, please send an email to the **finance team** with the following details:
+To submit expenses, please fill in the [Wire Form](LF\ Wire\ Instructions.pdf) and send it via email to the **finance team** with the following details:
 - Name and surname of the claimant (as appear on bank account);
+- Home address of the claimant;
 - Bank account details of the claimant:
     * for US-based bank accounts: account number and sort code,
     * for non-US bank accounts: IBAN.
 - Email address of the claimant (please provide an address you check regularly as we might need extra information from you);
 - Reason for the claim (e.g. Meetup.com subscription fees for Jan 2017 - R-ladies London);
 - Receipt for each of the item you wish to get reimbursed;
+- If you are a US recipients, let us know if you prefer a check or wire transfer. 
 - Lastly, let us know if you wish to join the private slack-channel 'expenses' to discuss about your claim.
 
 ## Timing
