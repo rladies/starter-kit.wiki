@@ -29,8 +29,8 @@ You can access your personal email name@rladies.org via webmail and/or an email 
     - port: 587
 
   - USERNAME
-    - incoming: your username (e.g. if your address is maggie@rladies.org, your username is maggie)
-    - outgoing: your username (see above)
+    - incoming: Use the full email address (e.g. maggie@rladies.org)
+    - outgoing: Use the full email address (e.g. maggie@rladies.org)
 
 5. Finally click on Done ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird2.png)
 
