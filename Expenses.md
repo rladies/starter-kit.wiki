@@ -6,11 +6,11 @@ As a matter of priority we are currently reimbursing the following:
 - Meetup.com subscription fees;
 - Website registration and hosting fees.
 
-If you wish to get reimbursed a different type of expense, please contact the **finance team** (see email address below).
+If you wish to get reimbursed a different type of expense, please contact the **finance team** (finance@rladies.org).
 
 ## How to submit expenses
 
-To submit expenses, please fill in the [Wire Form](LF_Wire_Instructions.pdf) and send it via email to the **finance team** with the following details:
+To submit expenses, please fill in the [Wire Form](LF_Wire_Instructions.pdf) and send it via email to the **finance@rladies.org** with the following details:
 - Name and surname of the claimant (as appear on bank account);
 - Home address of the claimant;
 - Bank account details of the claimant:
