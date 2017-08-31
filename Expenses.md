@@ -17,7 +17,7 @@ To submit expenses, please fill in the [Wire Form](LF_Wire_Instructions.pdf) and
     * for US-based bank accounts: account number and sort code,
     * for non-US bank accounts: IBAN.
 - Email address of the claimant (please provide an address you check regularly as we might need extra information from you);
-- Reason for the claim (e.g. Meetup.com subscription fees for Jan 2017 - R-ladies London);
+- Reason for the claim (e.g. Meetup.com subscription fees for Jan 2017 - R-ladies City1 + City2 + City3);
 - Receipt for each of the item you wish to get reimbursed;
 - If you are a US recipients, let us know if you prefer a check or wire transfer. 
 - Lastly, let us know if you wish to join the private slack-channel 'expenses' to discuss about your claim.
