@@ -10,17 +10,19 @@ If you wish to get reimbursed a different type of expense, please contact the **
 
 ## How to submit expenses
 
-To submit expenses, please fill in the [Wire Form](LF_Wire_Instructions.pdf) and send it via email the **finance team** with the following details:
-- Name and surname of the claimant (as appear on bank account);
-- Home address of the claimant;
-- Bank account details of the claimant:
-    * for US-based bank accounts: account number and sort code,
-    * for non-US bank accounts: IBAN.
-- Email address of the claimant (please provide an address you check regularly as we might need extra information from you);
-- Reason for the claim (e.g. Meetup.com subscription fees for Jan 2017 - R-ladies City1 + City2 + City3);
-- Receipt for each of the item you wish to get reimbursed;
-- If you are a US recipients, let us know if you prefer a check or wire transfer. 
-- Lastly, let us know if you wish to join the private slack-channel 'expenses' to discuss about your claim.
+To submit expenses, please follow this procedure:
+
+1. Complete the [R Consortium Expense Reimbursement form](R_Consortium_Expense_Reimbursement_Template.xls) filling in dates and descriptions of the expenses such as meetup subscription, etc. Sign and date the form.
+
+2. If you reside in the US, you will get a check payment (remember to specify your home address in the R Consortium Expense Reimbursement form). If you reside outside the US, please fill in the [Wire Form](LF_Wire_Instructions.pdf) as the payment will be made via wire transfer (remember to specify the IBAN in your bank account details).
+
+3. Please send the expense report, wire form (if applicable) and all the receipts (.pdf) as stated on the expense report to the **finance team** (finance@rladies.org).
+
+Please remember:
+
+- to use an address you check regularly as we might need extra information from you;
+- to provide a receipt for each item you wish to get reimbursed;
+- lastly, let us know if you wish to join the private slack-channel 'expenses' to join discussion related to expenses.
 
 ## Timing
 
