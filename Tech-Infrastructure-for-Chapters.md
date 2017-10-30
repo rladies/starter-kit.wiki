@@ -16,10 +16,12 @@
   “R-Ladies [your location]”, for example: “R-Ladies San Francisco” or “R-Ladies London”.
   (Note: capital “L” for the Ladies)
 * Modify the URL of the meetup.com to be: meetup.com/rladies-your-location
-  (lower-case, without the dash between r & ladies)
+  (lower-case, **without** the dash between r & ladies)
+  * Example: meetup.com/rladies-san-francisco/ & https://www.meetup.com/rladies-london/
 * If you are setting up a group for a different chapter: you can make the local organiser
   a "co-organiser" of the meetup once they have joined the group (see [more detailed instructions here](https://github.com/rladies/starter-kit/wiki/How-to-add-new-meetup-group)
-* Add the "R-Ladies" tag to your group.  Note that the quotes are required; Add "R-Ladies" not R-Ladies. You can add a tag at this URL (update for your group): https://www.meetup.com/rladies-your-location/manage/settings/topics/  To verify that you've successfully added the "R-Ladies" tag, you can view the list of R-Ladies meetups [here](https://www.meetup.com/topics/r-ladies/). You can find [more detailed instructions here](https://github.com/rladies/starter-kit/wiki/How-to-add-rladies-topic-on-meetup)
+* Add the "R-Ladies" tag to your group.  Note that the quotes are required; Add "R-Ladies" not R-Ladies. You can add a tag at this URL (update for your group): https://www.meetup.com/rladies-your-location/manage/settings/topics/  
+To verify that you've successfully added the "R-Ladies" tag, you can view the list of R-Ladies meetups [here](https://www.meetup.com/topics/r-ladies/). You can find [more detailed instructions here](https://github.com/rladies/starter-kit/wiki/How-to-add-rladies-topic-on-meetup)
 
 #### Twitter
 
