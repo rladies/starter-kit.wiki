@@ -67,7 +67,7 @@ This policy is licensed under the Creative Commons Zero license.
 
 R-Ladies se dedica a proporcionar una experiencia libre de acoso para todos. Desde R-Ladies no toleramos el acoso de los participantes en ninguna de las formas posibles.
 
-Este código de conducta aplica en todos los espacios de participación de R-Ladies, incluyendo reuniones, Twitter, Slack, listas de correo, tanto online como offline. Cualquier persona que viole este código de conducta deberá ser sancionada o expulsada de estos espacios a discreción de los miembros fundadores.
+Este código de conducta aplica en todos los espacios de participación de R-Ladies, incluyendo reuniones, Twitter, Slack, listas de correo, tanto online como offline. Cualquier persona que viole este código de conducta deberá ser sancionada o expulsada de estos espacios a discreción del Equipo de Dirección Global.
 
 Algunos espacios de R-Ladies pueden tener reglas de conducta adicionales, las cuales serán de libre acceso y estarán disponibles para los participantes.
 
