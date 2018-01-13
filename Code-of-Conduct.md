@@ -92,7 +92,7 @@ El acoso incluye:
 - Deliberadamente "publicar" cualquier aspecto de la identidad de una persona sin su consentimiento, salvo cuando sea necesario para proteger a las personas vulnerables de abuso intencional.
 - Publicación de una comunicación privada no hostigadora.
 
-R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de las personas privilegiadas. Los miembros fundadores no actuarán sobre las quejas relativas a:
+R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de las personas privilegiadas. Equipo de Dirección Global no actuará sobre las quejas relativas a:
 
 - Los "inversos", como el racismo inverso, el sexismo inverso y la cisfobia.
 - La comunicación razonable de los límites, como "déjame en paz", o “No estoy hablando de ésto contigo".
@@ -101,9 +101,9 @@ R-Ladies prioriza la seguridad de las personas marginadas sobre la comodidad de 
 
 ### Reportar
 
-Si estás siendo acosado por un miembro/invitado/participante de R-Ladies, o notas que alguien más está siendo acosado, o tienes cualquier otra preocupación, por favor ponte en contacto con los miembros fundadores a través de reporting [at] rladies [dot] org. Las incidencias locales serán manejadas junto con las organizadoras locales. Si la persona que te está acosando está en el equipo, ella se recusará de manejar tu incidente. Responderemos tan pronto como podamos.
+Si estás siendo acosado por un miembro/invitado/participante de R-Ladies, o notas que alguien más está siendo acosado, o tienes cualquier otra preocupación, por favor ponte en contacto con el Equipo de Dirección Global a través de reporting [at] rladies [dot] org. Las incidencias locales serán manejadas junto con las organizadoras locales. Si la persona que te está acosando está en el equipo, ella se recusará de manejar tu incidente. Responderemos tan pronto como podamos.
 
-Este código de conducta se aplica a los espacios de R-Ladies, pero si usted está siendo acosado por un miembro/invitado/participante de R-Ladies fuera de nuestros espacios, también queremos saberlo. Tomaremos en serio todos los informes de buena fe de acoso de los miembros de R-Ladies, especialmente de los 5 miembros fundadores. Esto incluye el acoso fuera de nuestros espacios y sea cual sea el momento. Los miembros fundadores se reservan el derecho de excluir a las personas de R-Ladies sobre la base de su comportamiento pasado, incluyendo el comportamiento fuera de los espacios de R-Ladies y hacia las personas que no están en R-Ladies.
+Este código de conducta se aplica a los espacios de R-Ladies, pero si usted está siendo acosado por un miembro/invitado/participante de R-Ladies fuera de nuestros espacios, también queremos saberlo. Tomaremos en serio todos los informes de buena fe de acoso de los miembros de R-Ladies, especialmente de los 5 miembros del Equipo de Dirección Global. Esto incluye el acoso fuera de nuestros espacios y sea cual sea el momento. El Equipo de Dirección Global se reserva el derecho de excluir a las personas de R-Ladies sobre la base de su comportamiento pasado, incluyendo el comportamiento fuera de los espacios de R-Ladies y hacia las personas que no están en R-Ladies.
 
 Con el fin de proteger a los voluntarios contra el abuso y el agotamiento que este podría generar, nos reservamos el derecho de rechazar cualquier informe que creamos haber sido hecho de mala fe. Los informes destinados a silenciar las críticas legítimas pueden ser eliminados sin respuesta.
 
@@ -113,7 +113,7 @@ Respetaremos las solicitudes de confidencialidad con el propósito de proteger a
 
 Se espera que los participantes a los que se les pida detener cualquier comportamiento de acoso, cumplan de inmediato.
 
-Si un participante se involucra en un comportamiento de acoso, los miembros fundadores podrán tomar cualquier acción que consideren apropiada, incluyendo la expulsión de todos los espacios de R-Ladies y la identificación del participante como acosador frente a otros miembros de R-Ladies o al público en general.
+Si un participante se involucra en un comportamiento de acoso, el Equipo de Dirección Global podrá tomar cualquier acción que considere apropiada, incluyendo la expulsión de todos los espacios de R-Ladies y la identificación del participante como acosador frente a otros miembros de R-Ladies o al público en general.
 
 Esta política se encuentra bajo la licencia Creative Commons Zero.
 
