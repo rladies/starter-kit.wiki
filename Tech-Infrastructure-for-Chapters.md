@@ -1,17 +1,15 @@
 #### E-Mail
 
-* You can get your personal R-Ladies Organizer email, yourname [at] rladies [dot] org and one for your chapter, e.g., boston [at] rladies [dot] org, which forwards to all organisers of a chapter.  Erin (from R-Ladies San Francisco) manages our email server so please send her an email (erin [at] rladies [dot] org) and she will be able to set those up for you.
+* You can get your personal R-Ladies Organizer email, yourname@rladies.org and one for your chapter, e.g., yourcity@rladies.org, which forwards to all organisers of a chapter.  Erin (from R-Ladies San Francisco) manages our email server so please send her an email (erin [at] rladies [dot] org) and she will be able to set those up for you.
+* Your chapter email account should be used to set up any chapter social media accounts (e.g. Twitter). 
 * Instructions on how use your rladies.org email in a mail client or within Gmail are [here](https://github.com/rladies/starter-kit/wiki/How-to-access-your-rladies-email-address).
 
 
 #### Meetup 
 
-* Currently [meetup.com](meetup.com) accounts are self-funded, but we are waiting to get
-  a grant from the R-Consortium. We have been sharing accounts so that we can put three
+* R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium. We have been sharing accounts so that we can put three
   meetups on one account for the same price, or rather, someone who is paying $15/mo for
-  a meetup.com account sets up three groups under their account (that’s the limit). Ask
-  in the #new_chapters channel on Slack if anybody has any groups left on their account.
-  We are trying to cluster groups geographically.
+  a meetup.com account sets up three groups under their account (that’s the limit). Ask @gabi in the #new_chapters channel on Slack to help get your meetup.com group set up.
 * Form a group on the [meetup.com](meetup.com) site with the name
   “R-Ladies [your location]”, for example: “R-Ladies San Francisco” or “R-Ladies London”.
   (Note: capital “L” for the Ladies)
