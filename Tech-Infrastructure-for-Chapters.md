@@ -26,6 +26,7 @@ To verify that you've successfully added the "R-Ladies" tag, you can view the li
 #### Twitter
 
 * Local Twitter handle (optional, but encouraged!) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group name (above). If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).
+* Please use your chapter R-Ladies email address (e.g. yourcity@rladies.org) to set up Twitter and other social media accounts rather than a personal email address.  
 
 #### GitHub
 
