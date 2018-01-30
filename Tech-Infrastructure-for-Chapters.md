@@ -1,6 +1,8 @@
 #### E-Mail
 
-* You can get your personal R-Ladies Organizer email, yourname@rladies.org and one for your chapter, e.g., yourcity@rladies.org, which forwards to all organisers of a chapter.  Erin (from R-Ladies San Francisco) manages our email server so please send her an email (erin [at] rladies [dot] org) and she will be able to set those up for you.  In the email, please send the first and last names of the co-organizers of your group, along with the desired usernames for you and your co-organizers (most people choose to use their first name as a username, but you can choose any username you like).
+* You can get your personal R-Ladies Organizer email, yourname@rladies.org and one for your chapter, e.g., yourcity@rladies.org, which forwards to all organisers of a chapter.  
+   * Erin (from R-Ladies Global Leadership team & R-Ladies San Francisco) manages our email server so please send her an email (erin [at] rladies [dot] org) and she will be able to set those up for you.  
+   * In the email, please send the first and last names of the co-organizers of your group, along with the desired usernames for you and your co-organizers (most people choose to use their first name as a username, but you can choose any username you like).
 * Your chapter email account should be used to set up any chapter social media accounts (e.g. Twitter). 
 * Instructions on how use your rladies.org email in a mail client or within Gmail are [here](https://github.com/rladies/starter-kit/wiki/How-to-access-your-rladies-email-address).
 
