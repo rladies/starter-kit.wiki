@@ -27,13 +27,14 @@ To verify that you've successfully added the "R-Ladies" tag, you can view the li
 #### Twitter
 
 * Local Twitter handle (optional, but encouraged!) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group name (above). If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).
-* Please use your chapter R-Ladies email address (e.g. yourcity@rladies.org) to set up Twitter and other social media accounts rather than a personal email address.  
+* Please use your chapter R-Ladies email address (e.g. yourcity@rladies.org) to set up Twitter and other social media accounts rather than a personal email address. 
+* Don't forget to add the R-Ladies logo and the purple color. 
+* You can find some inspiration here: https://twitter.com/gdequeiroz/lists/rladies-chapters/members 
 
 #### GitHub
 
 * There is a [global organisation](http://github.com/rladies) to collect all material
-  related to R-Ladies in one place, so it's easier to know what's out there and get
-  inspired by what other chapters did. Contact any of the admins (e.g. @hannah) of the
+  related to R-Ladies in one place, so it's easier to know what's out there and get inspired by what other chapters did. Contact any of the admins (e.g. @hannah) of the
   GitHub organisation to be added as a member.
 * You can add repositories as needed. If you have presentations, please add them all to
   one repo for your chapter, e.g., meetup-presentations_london. If you have code for a
