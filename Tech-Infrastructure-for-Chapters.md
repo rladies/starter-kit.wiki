@@ -9,9 +9,7 @@
 
 #### Meetup 
 
-* R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium. We have been sharing accounts so that we can put three
-  meetups on one account for the same price, or rather, someone who is paying $15/mo for
-  a meetup.com account sets up three groups under their account (that’s the limit). Ask Gabriela (@gdequeiroz) in the #new_chapters channel on Slack to help get your meetup.com group set up.
+* `Ask Gabriela (@gdequeiroz) in the #new_chapters channel on Slack to help get your meetup.com group set up`. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium. We have been sharing accounts so that we can put three meetups on one account for the same price, or rather, someone who is paying $15/mo for a meetup.com account sets up three groups under their account (that’s the limit).
 * Form a group on the [meetup.com](meetup.com) site with the name
   “R-Ladies [your location]”, for example: “R-Ladies San Francisco” or “R-Ladies London”.
   (Note: capital “L” for the Ladies)
