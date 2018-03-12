@@ -71,6 +71,10 @@ The color is: `#88398a`
 
 Organizers and co-organizers of the chapters. If you want someone to be added, please send an email to slack [at] rladies [dot] org.
 
+#### How can I add my city or chapter to my Slack profile.
+
+Go to `Profile and account` > `Edit Profile` > then add it to `What I do`
+
 
 ## Material
 
