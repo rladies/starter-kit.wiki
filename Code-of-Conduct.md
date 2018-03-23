@@ -154,7 +154,7 @@ R-Ladies prioriza a segurança das pessoas "marginalizadas" em detrimento do con
 
 ### Denúncias
 
-Se você for assediado por um membro / convidado / participante de / em algum evento R-Ladies, ou ainda observe que alguém esteja sob assédio ou tem outras dúvidas, entre em contato com os Membros Fundadores através de report@rladies.org. As incidências locais serão tratadas juntamente com os organizadores locais. Se a pessoa que está assediando você estiver na equipe, ela não participará da resolução do seu incidente. Responderemos o mais rápido possível.
+Se você for assediado por um membro / convidado / participante de / em algum evento R-Ladies, ou ainda observe que alguém esteja sob assédio ou tem outras dúvidas, entre em contato com os Membros Fundadores através de reporting [at] rladies [dot] org. As incidências locais serão tratadas juntamente com os organizadores locais. Se a pessoa que está assediando você estiver na equipe, ela não participará da resolução do seu incidente. Responderemos o mais rápido possível.
 
 Este código de conduta aplica-se aos espaços de eventos do R-Ladies. Mas, se você for assediado por um membro / convidado / participante em eventos do R-Ladies fora de nossos espaços, queremos saber sobre esse fato também. Levamos a sério todas as denúncias de assédio por parte de membros do R-Ladies, especialmente os membros fundadores. Isso inclui assédio fora de nossos espaços e assédios ocorridos a qualquer instante. Os membros fundadores se reservam o direito de excluir as pessoas do R-Ladies com base em seu comportamento passado, incluindo comportamento externo aos espaços R-Ladies e comportamento às pessoas externas ao R-Ladies.
 
