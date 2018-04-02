@@ -12,7 +12,7 @@ If you wish to get reimbursed a different type of expense, please contact the **
 
 To submit expenses, please follow the steps below:
 
-1. Complete the [R Consortium Expense Reimbursement form](R_Consortium_Expense_Reimbursement_Template.xls) filling in dates and descriptions of the expenses such as meetup subscription, etc. **Remember to add to the expenses any international transaction fees to transfer USD to your account (ask your bank for more details)**. Sign and date the form.
+1. Complete the [R Consortium Expense Reimbursement form](R_Consortium_Expense_Reimbursement_Template.xls) filling in dates and descriptions of the expenses. **Remember to add to the expenses any international transaction fees to transfer USD to your account (ask your bank for more details)**. Sign and date the form.
 
 2. If you reside in the US, you will get a check payment (remember to specify your home address in the R Consortium Expense Reimbursement form). If you reside outside the US, please fill in the [Wire Form](LF_Wire_Instructions.pdf) as the payment will be made via wire transfer (remember to specify the IBAN in your bank account details).
 
