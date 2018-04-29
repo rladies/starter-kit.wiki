@@ -16,7 +16,7 @@ To submit expenses, please follow the steps below:
 
 2. If you reside in the US, you will get a check payment (remember to specify your home address in the reimbursement form). If you reside outside the US, please fill in the [Wire Form](LF_Wire_Instructions.pdf) as the payment will be made via wire transfer (remember to specify the IBAN in your bank account details).
 
-3. Create 1 pdf file containing: the reimbursement form, wire form (if applicable) and all the receipts. Name the file YYYYMMDD_SURNAMENAME.pdf, where YYYYMMDD is the date you submit of your expenses.
+3. Create 1 pdf file containing: the reimbursement form, wire form (if applicable) and all the receipts. Name the file <YYYYMMDD_SURNAMENAME.pdf>, where YYYYMMDD is the date you submit of your expenses.
 
 4. Send the pdf to the **finance team** (finance@rladies.org)
 
