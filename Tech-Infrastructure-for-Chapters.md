@@ -11,7 +11,7 @@
 
 * Ask Gabriela (@gdequeiroz) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
 
-You don't have to worry about the steps below. Gabriela will setup all that for you. 
+**You don't have to worry about the steps below. Gabriela will setup all that for you.**
 
 * Form a group on the [meetup.com](meetup.com) site with the name
   “R-Ladies [your location]”, for example: “R-Ladies San Francisco” or “R-Ladies London”.
