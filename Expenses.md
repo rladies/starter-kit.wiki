@@ -3,8 +3,9 @@ Subject to availability of funding, expenses to get an RLadies chapter up and ru
 ## What expenses can I get reimbursed?
 
 As a matter of priority we are currently reimbursing the following:
-- Meetup.com subscription fees;
-- Website registration and hosting fees.
+- Meetup.com subscription fees
+
+**PLEASE NOTE:** We encourage you to ask Gabriela (@gdequeiroz) to set up the meetup account for you and we will take care of the fees for you.
 
 If you wish to get reimbursed a different type of expense, please contact the **finance team** (finance@rladies.org).
 
