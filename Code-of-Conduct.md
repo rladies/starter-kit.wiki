@@ -46,7 +46,7 @@ R-Ladies prioritizes marginalized people's safety over privileged people's comfo
 On Slack:
 
 * Avoid using overtly sexual or offensive usernames or profile photos which might detract from a friendly, safe and welcoming environment for all.
-* Do not publish text/screenshots of anything shared in Slack without explicit consent from the author.  This includes screenshot of private messgaes to public channels, as well as conversations on public channels to anywhere outside of R-Ladies Slack.
+* Do not publish text/screenshots of anything shared in Slack without explicit consent from the author.  This includes screenshots of private messages to public channels, as well as conversations on public channels to anywhere outside of R-Ladies Slack.
 
 
 ### Reporting
