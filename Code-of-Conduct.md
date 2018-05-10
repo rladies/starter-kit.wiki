@@ -34,7 +34,7 @@ harassment purposes.
 * Continued one-on-one communication after requests to cease.
 * Deliberate "outing" of any aspect of a person's identity without their consent
 except as necessary to protect vulnerable people from intentional abuse.
-* Publication of non-harassing private communication.
+* Publication of non-harassing private communication.  
 
 R-Ladies prioritizes marginalized people's safety over privileged people's comfort. The Global Leadership Team will not act on complaints regarding:
 
@@ -42,6 +42,11 @@ R-Ladies prioritizes marginalized people's safety over privileged people's comfo
 * Reasonable communication of boundaries, such as "leave me alone," "go away," or "I'm not discussing this with you."
 * Communicating in a 'tone' you don't find congenial.
 * Criticizing racist, sexist, cissexist, or otherwise oppressive behavior or assumptions.
+
+On Slack:
+
+* Avoid using overtly sexual or offensive usernames or profile photos which might detract from a friendly, safe and welcoming environment for all.
+* Do not publish text/screenshots of anything shared in Slack without explicit consent from the author.  This includes screenshot of private messgaes to public channels, as well as conversations on public channels to anywhere outside of R-Ladies Slack.
 
 
 ### Reporting
