@@ -117,4 +117,19 @@ and click **OK/Aceptar**
 
 ![Account conected](https://github.com/rladies/starter-kit/blob/master/figures/outlook7.png)
 
+### Mac Mail
+
+1. Click on Mail > Add Account ...
+
+2. Choose "Other Mail Account"
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/macmail1.png)
+
+3. Enter email address and password.
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/macmail2.png)
+
+4. Choose POP and enter "mail.rladies.org" for both servers. Click "Sign In"
+
+![](https://github.com/rladies/starter-kit/blob/master/figures/macmail3.png)
 
