@@ -1,4 +1,3 @@
-# Streaming, recording, webinars
 
 Below are instructions how to get [streaming](#setup-livestream), [recording](#recordings) or [webinars](#webinar) working. 
 
