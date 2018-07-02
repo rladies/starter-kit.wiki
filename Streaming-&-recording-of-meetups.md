@@ -2,7 +2,7 @@
 Below are instructions how to get [streaming](#setup-livestream), [recording](#recordings) or [webinars](#webinar) working. 
 
 <!-- --------------------- -->
-## Setup livestream
+# Setup livestream
 <!-- --------------------- -->
 
 Livestreaming of a meetup is a great opportunity for people who cannot be present otherwise (e.g. other responsibilities or because they are located elsewhere). However, unless expensive technical equipment is used and lots of social media interaction happens, the quality of a livestream will not replace the actual physical meetup experience. 
@@ -21,7 +21,7 @@ Here is the *documentation* used to figure all this out:
 - https://support.google.com/youtube/answer/2853700 > option `webcam`
 - FAQ: https://support.google.com/youtube/answer/6273849?hl=en
 
-### Instructions
+## Instructions
 
 On an MacBook Air, these are the steps to make it work:
 
@@ -33,16 +33,16 @@ On an MacBook Air, these are the steps to make it work:
 6. Add [title](#tentative-title), [description](#tentative-description), change to `Science & Technology` category. 
 7. Add Logo as [tumbnail](https://github.com/rladies/starter-kit/blob/master/logo/R-LadiesGlobal_RBG_online_LogoOnly.png).
 
-### During streaming
+## During streaming
 
 Make sure somebody is taking care of questions and possible pointers to technical issues.
 
-### After streaming
+## After streaming
 
 To manage video after streaming use the dashboard:
 https://www.youtube.com/live_dashboard
 
-### Tentative `title`
+## Tentative `title`
 `Type-of-talk // Meetup #k // R-Ladies your-city`
 
 e.g. 
@@ -97,7 +97,7 @@ Technical disclaimer: this recording is done with an ordinary MacBook webcam and
 ```
 
 <!-- --------------------- -->
-## Recordings
+# Recordings
 <!-- --------------------- -->
 
 A livestream via youtube will automatically generate a recording. 
@@ -105,7 +105,7 @@ A livestream via youtube will automatically generate a recording.
 Alternatively, the meetup can be recorded using some software (e.g. quicktimeplayer), which is then uploaded to a streaming service like vimeo or youtube. However, these recordings will create quite large file sizes, and uploading such a file to youtube can take long, depending on the internet connection.
 
 <!-- --------------------- -->
-## Webinar
+# Webinar
 <!-- --------------------- -->
 
 Method of choice: [ZOOM](https://zoom.us/).
