@@ -32,3 +32,4 @@ Different ideas:
     * _How to create R-Ladies Database_
 * Advertising, Publicity and Event Discovery: Twitter, LinkedIn, Eventbrite etc. (i.e.,
   popular marketing channels and platforms in your area);  _Database (once developed!)_
+* Livestreaming or recording of an event ([instructions](https://github.com/rladies/starter-kit/wiki/Streaming-&-recording-of-meetups))
