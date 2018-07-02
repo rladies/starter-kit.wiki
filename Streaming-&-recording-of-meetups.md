@@ -35,7 +35,7 @@ On an MacBook Air, these are the steps to make it work:
 
 ### During streaming
 
-Make sure somebody is taking care of questions and possible pointers to technical issues.
+Make sure somebody is taking care of questions from the remote audience and possible pointers to technical issues.
 
 ### After streaming
 
