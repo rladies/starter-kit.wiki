@@ -12,7 +12,7 @@ Method of choice: [youtube](https://www.youtube.com/).
 Needed before going live:
 - **Webcam** (from MacBook Air)
 - **External microphone** (optional for good sound, we have this one from [BOYA](http://www.boya-mic.com/lavaliermicrophones/BY-M1.html))
-- **Google login** for Youtube (we created one for [R-Ladies Lausanne](https://www.youtube.com/channel/UCgmESmRO796bbzOxFNPtXWw))
+- **Google login** for Youtube
 - When using for the first time **enable live streaming** [24 hours in advance](https://www.youtube.com/live_dashboard) (!).
 - Make sure you notify the presenting people about the livestream too.
 - Solid WiFi.
