@@ -44,8 +44,7 @@ To verify that you've successfully added the "R-Ladies" tag, you can view the li
 
 #### Slack
 
-* To join the [global Slack](http://r-ladies.slack.com) please send an e-mail to
-  slack@rladies.org (only organizers and co-organizers)
+* Once you initiate the process of becoming an organizer by sending an email to info [at] rladies [dot] org, you will be sent and invite to the [R-Ladies Organizers' Slack](http://r-ladies.slack.com).
 * Please add your city or chapter to your Slack profile.  
 * You can create a channel on the global Slack for communication within your chapter,
   e.g., #rladies-san-francisco.
