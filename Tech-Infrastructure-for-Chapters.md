@@ -48,3 +48,4 @@ To verify that you've successfully added the "R-Ladies" tag, you can view the li
 * Please add your city or chapter to your Slack profile.  
 * You can create a channel on the global Slack for communication within your chapter,
   e.g., #rladies-san-francisco.
+* There is a global "all the R-Ladies" Slack (for all R-Ladies, not just organizers) in the works and should be announced soon! 
