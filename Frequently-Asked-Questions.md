@@ -67,9 +67,9 @@ The color is: `#88398a`
 
 ## Slack
 
-#### Can anyone be invited to the R-Ladies Slack?
+#### Can anyone be invited to the R-Ladies Organizers' Slack?
 
-Organizers and co-organizers of the chapters. If you want someone to be added, please send an email to slack [at] rladies [dot] org.
+Organizers and co-organizers of the chapters. If you want someone to be added, please DM anyone on the Leadership team on the Organizers' Slack (@adaish @claudia @erin @gdequeiroz @hannah) and they can send an invite.
 
 #### How can I add my city or chapter to my Slack profile.
 
