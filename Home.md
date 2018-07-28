@@ -4,9 +4,9 @@ The R-Ladies is a fast-growing community and there is probably an active group i
 
 ### Step-by-step guide:
 
-1. Check [current chapters](https://github.com/rladies/starter-kit/blob/master/Current-Chapters.md).
+1. Check [current chapters](https://github.com/rladies/starter-kit/blob/master/Current-Chapters.csv).
 2. Wish to join the R-Ladies community of organisers? Check our [tech infrastructure for chapters](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
-3. Here are few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
+3. Here are a few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
 4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct).
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
 6. [Claiming expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
