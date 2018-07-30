@@ -32,4 +32,8 @@ Different ideas:
     * _How to create R-Ladies Database_
 * Advertising, Publicity and Event Discovery: Twitter, LinkedIn, Eventbrite etc. (i.e.,
   popular marketing channels and platforms in your area);  _Database (once developed!)_
-* Livestreaming or recording of an event ([instructions](https://github.com/rladies/starter-kit/wiki/Streaming-&-recording-of-meetups))
+* Live streaming or recording of an event ([instructions](https://github.com/rladies/starter-kit/wiki/Streaming-&-recording-of-meetups))
+
+#### How to find a place to host your event?
+
+* You can host your meetup at WeWork. Right now it is available at some locations for free. See the instructions [here](https://github.com/rladies/starter-kit/wiki/Hosting-a-meetup-at-WeWork).
