@@ -10,7 +10,7 @@ The R-Ladies is a fast-growing community and there is probably an active group i
 4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct).
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
 6. [Claiming expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
-7. [Retiring your chapter](https://github.com/rladies/starter-kit/wiki/Retire-Chapter)
+7. [Retiring a chapter](https://github.com/rladies/starter-kit/wiki/Retiring-a-Chapter)
 8. [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions)
 
 ### Rules and Guidelines
