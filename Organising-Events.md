@@ -36,4 +36,5 @@ Different ideas:
 
 #### How to find a place to host your event?
 
-* You can host your meetup at WeWork. Right now it is available at some locations for free. See the instructions [here](https://github.com/rladies/starter-kit/wiki/Hosting-a-meetup-at-WeWork).
+* You can host your meetup at WeWork. Right now it is available at some locations for free. [Here](https://help.meetup.com/hc/en-us/articles/360003890332-Meetup-WeWork-Locations) is the list of places participating in the Meetups@WeWork pilot program. 
+  * For instructions on how to book, see [here](https://github.com/rladies/starter-kit/wiki/Hosting-a-meetup-at-WeWork). 
