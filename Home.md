@@ -11,7 +11,7 @@ The R-Ladies is a fast-growing community and there is probably an active group i
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
 6. [Claiming expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
 7. [Retiring a chapter](https://github.com/rladies/starter-kit/wiki/Retiring-a-Chapter)
-8. [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions)
+8. Have questions? Take a look at our [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions)
 
 ### Rules and Guidelines
 
