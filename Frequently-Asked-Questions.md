@@ -1,32 +1,4 @@
-## Sponsorship
-
-
-#### How have people been managing sponsorship money? 
-
-Unfortunately, we are not a corporation to open a chapter/org bank account (we are not an official non-profit org yet but hopefully at some point, we will). The only way to manage sponsorship money is via personal account.
-
-
-#### There is a company interested in sponsoring my meetup. What should I do?
-
-You can list them as an official sponsor on your meetup group page if they sponsor multiple events, or simply add a note to the meetup event page if they sponsor a single event
-
-#### Is there any kind of sponsorship you know of? 
-
-Yes, there is! free money (although it's not much) 
-See more info: [here](https://twitter.com/RStudioJoe/status/913515254998376449?s=09) and [here](https://www.r-consortium.org/projects/r-user-group-support-program).
-
-
-## Stickers
-
-#### How can I get some R-Ladies stickers? 
-
-At this moment we don't have a good way of distributing it (we are working on it!) but you 
-can print some R-Ladies stickers yourself.
-See here: [https://github.com/rladies/starter-kit/tree/master/stickers](https://github.com/rladies/starter-kit/tree/master/stickers)
-
-#### How can I get some R-Studio stickers? 
-
-You can send an email to Anne Carome anne [at] rstudio [dot] com
+### ⚠️ Make sure that your chapter information is up to date. You can check [here](https://github.com/rladies/starter-kit/blob/master/Current-Chapters.csv). If you need to add/change anything, please make a PR ([Pull Request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork)). Your info should be up to date. ⚠️ 
 
 
 ## Social Media
@@ -63,6 +35,39 @@ YES! Instructions are on the starter-kit: [https://github.com/rladies/starter-ki
 
 A: Group Tools > Edit appearance  > Colour palette
 The color is: `#88398a`
+
+
+## Sponsorship
+
+
+#### How have people been managing sponsorship money? 
+
+Unfortunately, we are not a corporation to open a chapter/org bank account (we are not an official non-profit org yet but hopefully at some point, we will). The only way to manage sponsorship money is via personal account.
+
+
+#### There is a company interested in sponsoring my meetup. What should I do?
+
+You can list them as an official sponsor on your meetup group page if they sponsor multiple events, or simply add a note to the meetup event page if they sponsor a single event
+
+#### Is there any kind of sponsorship you know of? 
+
+Yes, there is! free money (although it's not much) 
+See more info: [here](https://twitter.com/RStudioJoe/status/913515254998376449?s=09) and [here](https://www.r-consortium.org/projects/r-user-group-support-program).
+
+
+## Stickers
+
+#### How can I get some R-Ladies stickers? 
+
+At this moment we don't have a good way of distributing it (we are working on it!) but you 
+can print some R-Ladies stickers yourself.
+See here: [https://github.com/rladies/starter-kit/tree/master/stickers](https://github.com/rladies/starter-kit/tree/master/stickers)
+
+#### How can I get some R-Studio stickers? 
+
+You can send an email to Anne Carome anne [at] rstudio [dot] com
+
+
 
 
 ## Slack
