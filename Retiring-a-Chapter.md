@@ -2,7 +2,7 @@ Once a chapter is created, we would love to see it grow and be active. We suppor
 
 All this infrastructure is time and resource intensive to maintain, therefore we cannot sustain a limitless number of chapters. We provide resources on a first-come-first-serve basis but expect chapters to be actively engaging the local community. As a rule of thumb, we expect at least a meetup within 6 months from the initial setup and, possibly, more often thereafter.
 
-Many R-Ladies chapters organize monthly, bi-monthly or quarterly events, but the frequency of meetups depends on the demand of your local community and on the availability of the organizers. In general, organizing events is much easier if you let people help you. We encourage you to co-organizers and volunteers to help split the workload.
+Many R-Ladies chapters organize monthly, bi-monthly or quarterly events, but the frequency of meetups depends on the demand of your local community and on the availability of the organizers. In general, organizing events is much easier if you let people help you. We encourage you to welcome co-organizers and volunteers to help split the workload.
 
 If there are no events within the last 6 months, we will get in touch to know whether there is anything we could help you with or you simply prefer to retire your chapter. Should you wish to chat with us about options before the end of the 6 months, please feel free to contact the leadership team on the organizers slack or email info@rladies.org.
 
