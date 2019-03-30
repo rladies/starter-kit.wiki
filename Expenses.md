@@ -7,7 +7,9 @@ As a matter of priority we are currently reimbursing the following:
 
 **PLEASE NOTE:** We encourage you to ask Gabriela (@gdequeiroz) to set up the meetup account for you and we will take care of the fees for you.
 
-If you wish to get reimbursed a different type of expense, please contact the **finance team** (finance@rladies.org).
+If you wish to get reimbursed a different type of expense, we suggest to get a sponsor or to apply for a grant through the [R User Group support program](https://www.r-consortium.org/projects/r-user-group-support-program) (grants start from $150).
+
+If you cannot get an sponsor/grant and wish to discuss what type of expenses could be covered by the R-Ladies organisation, please contact the **finance team** (finance@rladies.org) **before making any expense**.
 
 ## How to submit expenses
 
