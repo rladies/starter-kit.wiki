@@ -1,6 +1,7 @@
 Welcome to the starter-kit wiki!
 
-The R-Ladies is a fast-growing community and there is probably an active group in your area, have a look at the list of current chapters. If an R-Ladies group already exists in your city, feel free to get in touch with the organisers. If not, follow the instructions below to set up a brand new R-Ladies chapter in your area.
+The R-Ladies is a fast-growing community and there is probably an active group in your area, have a look at the list of current chapters. If an R-Ladies group already exists in your city, feel free to get in touch with the organisers. If not, the first step is to send us an email (info@rladies.org).
+After we reply to your email onboarding you, follow the instructions below to set up a brand new R-Ladies chapter in your area.
 
 ### Step-by-step guide:
 
