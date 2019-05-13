@@ -14,7 +14,7 @@
 
 #### Twitter
 
-* Local Twitter handle (optional, but encouraged!) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group name (above). If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).
+* Local Twitter handle (optional, but encouraged!) should also use the @RLadiesLocation format, for example: [@RLadiesSF](https://twitter.com/RLadiesSF) and [@RLadiesLondon](https://twitter.com/RLadiesSF), with the same name as the meetup.com group name (above). If the city name is too long for a Twitter handle, you can use an abbreviation such as [@RLadiesCDMX](https://twitter.com/RLadiesCDMX).  The "name" on the account should be "R-Ladies Location". (e.g. [@RLadiesLondon](https://twitter.com/RLadiesLondon)).
 * Please use your chapter R-Ladies email address (e.g. yourcity@rladies.org) to set up Twitter and other social media accounts rather than a personal email address. 
 * Don't forget to add the R-Ladies logo and the purple color. 
 * You can find some inspiration here: https://twitter.com/gdequeiroz/lists/rladies-chapters/members 
