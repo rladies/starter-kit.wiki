@@ -1,7 +1,7 @@
 #### E-Mail
 
 * You can get a chapter email (yourcity@rladies.org) which can be set up to forward to all the organisers of a chapter.  As of March 18, 2019, we are no longer issuing personal rladies.org emails (yourname@rladies.org) to organizers and will have chapter emails only.
-   * Yanina (R-Ladies Santa Rosa) and Erin (from R-Ladies Global Leadership team & R-Ladies San Francisco) manages our email server so please send then an email (email [at] rladies [dot] org) and Yanina will set up your chapter email for you.  Please be patient, as these requests are processed weekly.
+   * Yanina (R-Ladies Santa Rosa) and Erin (from R-Ladies Global Leadership team & R-Ladies San Francisco) manages our email server so please send them an email (email [at] rladies [dot] org) and Yanina will set up your chapter email for you.  Please be patient, as these requests are processed weekly.
    * In the email, please send the personal email addresses for you and your co-organizers if you would like chapter email to forward there, otherwise, please be responsible for checking your chapter email via webmail or by setting it up on your email client.
 * 🚨 **[VERY IMPORTANT]** **Your chapter email account should be used to set up any chapter social media accounts (e.g. Twitter, Instagram, etc).**
 * Instructions on how use your rladies.org email in a mail client or within Gmail are [here](https://github.com/rladies/starter-kit/wiki/How-to-access-your-rladies.org-email-address).
@@ -9,7 +9,7 @@
 
 #### Meetup 
 
-* Ask Gabriela (@gdequeiroz) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
+* Ask Claudia (@claudia) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
 
 
 #### Twitter
