@@ -1,3 +1,15 @@
+#### Slack
+
+* Once you initiate the process of becoming an organizer by sending an email to info [at] rladies [dot] org, you will be sent and invite to the [R-Ladies Organizers' Slack](http://r-ladies.slack.com).
+* Please add your city or chapter to your Slack profile.  
+* You can create a channel on the global Slack for communication within your chapter,
+  e.g., #rladies-san-francisco.
+* There is a global "all the R-Ladies" Slack (for all R-Ladies, not just organizers) in the works and should be announced soon!
+
+#### Meetup 
+
+* Ask Claudia (@claudia) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
+
 #### E-Mail
 
 * You can get a chapter email (yourcity@rladies.org) which can be set up to forward to all the organisers of a chapter.  As of March 18, 2019, we are no longer issuing personal rladies.org emails (yourname@rladies.org) to organizers and will have chapter emails only.
@@ -5,12 +17,6 @@
    * In the email, please send the personal email addresses for you and your co-organizers if you would like chapter email to forward there, otherwise, please be responsible for checking your chapter email via webmail or by setting it up on your email client.
 * 🚨 **[VERY IMPORTANT]** **Your chapter email account should be used to set up any chapter social media accounts (e.g. Twitter, Instagram, etc).**
 * Instructions on how use your rladies.org email in a mail client or within Gmail are [here](https://github.com/rladies/starter-kit/wiki/How-to-access-your-rladies.org-email-address).
-
-
-#### Meetup 
-
-* Ask Claudia (@claudia) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
-
 
 #### Twitter
 
@@ -28,11 +34,3 @@
   one repo for your chapter, e.g., meetup-presentations_london. If you have code for a
   workshop you can add a new repository for that. Please name it location_*, e.g.,
   london_20161130_h2o-and-r.
-
-#### Slack
-
-* Once you initiate the process of becoming an organizer by sending an email to info [at] rladies [dot] org, you will be sent and invite to the [R-Ladies Organizers' Slack](http://r-ladies.slack.com).
-* Please add your city or chapter to your Slack profile.  
-* You can create a channel on the global Slack for communication within your chapter,
-  e.g., #rladies-san-francisco.
-* There is a global "all the R-Ladies" Slack (for all R-Ladies, not just organizers) in the works and should be announced soon! 
