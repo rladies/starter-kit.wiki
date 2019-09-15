@@ -11,7 +11,8 @@ After we reply to your email onboarding you, follow the instructions below to se
 4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct)
 5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
 6. [Retiring a chapter](https://github.com/rladies/starter-kit/wiki/Retiring-a-Chapter)
-7. Have questions? Take a look at our [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions) 
+7. Claiming [expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
+8. Have questions? Take a look at our [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions) 
 
 ### Rules and Guidelines
 
