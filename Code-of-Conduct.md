@@ -1,7 +1,9 @@
 ### Languages
 
 - [English](#english)
+
 - [Spanish](#spanish)
+
 - [Portuguese](#portuguese)
 
 # English
