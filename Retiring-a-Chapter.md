@@ -13,4 +13,11 @@ Please note:
 
 🚨**If your chapter is labelled as 'inactive', we will get in touch to know whether there is anything we could help you with or you simply prefer to retire your chapter. Should you wish to chat with us about options before the end of the 6 months, please feel free to contact the leadership team on the organizers slack or email info@rladies.org.**
 
-If things do not work out as expected and you wish to retire your chapter, be aware that subscriptions cannot be paused. If you choose to retire as an organizer (and there are no other organizers), we would like for you to email your meetup group to see if there is anyone else from the group who would like to take over the chapter.  If you cannot find anyone, we will do our best to find somebody else willing to take over your chapter. If we cannot, we will delete your group on meetup.com, your R-Ladies email and temporarily disable the chapter's Twitter account.  If you have a local Slack or Facebook group and no one wants to maintain those, then those should be closed as well.
+If things do not work out as expected and you wish to retire your chapter, be aware that subscriptions cannot be paused. If you choose to retire as an organizer (and there are no other organizers), we would like for you to email your meetup group to see if there is anyone else from the group who would like to take over the chapter.  If you cannot find anyone, we will do our best to find somebody else willing to take over your chapter. 
+
+If no one can take care of your chapter, we will have to delete:
+
+- your meetup.com page,
+- your R-Ladies email address.
+
+If you setup a local Slack, Twitter, Facebook or other social accounts, please make sure these are setup using the R-Ladies email address, or transfer those to us. Please email info@rladies.org if you need any clarifications.
