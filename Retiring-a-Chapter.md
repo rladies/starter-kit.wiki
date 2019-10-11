@@ -5,19 +5,18 @@ All this infrastructure is time and resource intensive to maintain, therefore we
 Many R-Ladies chapters organize monthly, bi-monthly or quarterly events, but the frequency of meetups depends on the demand of your local community and on the availability of the organizers. In general, organizing events is much easier if you let people help you. We encourage you to welcome co-organizers and volunteers to help split the workload.
 
 You can check your chapter' status here: [https://r-community.github.io/user-groups/rladies.html](https://r-community.github.io/user-groups/rladies.html).
-Please note:
+Please note: **Active groups** have had an event in the past 6 months or have an upcoming event in the future; **Inactive groups** have not had an event in the past 6 months and do not have an upcoming event; **Unbegun groups** have not had an event in the past and none are planned for the future.
 
-- Active groups have had an event in the past 6 months or have an upcoming event in the future
-- Inactive groups have not had an event in the past 6 months and do not have an upcoming event
-- Unbegun groups have not had an event in the past and none are planned for the future
+🚨**If your chapter is labelled as 'inactive', below are the steps we follow:**
 
-🚨**If your chapter is labelled as 'inactive', we will get in touch to know whether there is anything we could help you with or you simply prefer to retire your chapter. Should you wish to chat with us about options before the end of the 6 months, please feel free to contact the leadership team on the organizers slack or email info@rladies.org.**
+1. At the beginning of every quarter a list is compiled with inactive chapters (no activity in the previous 6 months) and retirement is discussed during the first available leadership call. The list of inactive chapters is also available here: https://r-community.github.io/user-groups/rladies.html.
+2. We notify inactive chapters that they are going to be retired soon. Notifications are sent to <chapter_name>@rladies.org, please check emails regularly.
+3. If no answer is received we will message the organisers on slack (please check slack regularly).
+4. If no answer is received, we assume you are happy to retire your chapter.
+5. If you struggle to organise events, please let us know and we will put you in contact with an experienced organiser that could mentor you. Remember that if you organise an event, your chapter is automatically removed from the list of retiring chapters.
+6. If you are busy and can no longer organise events, please let us know asap and send us login credentials to local email/slack/twitter/facebook etc. Please also message the members of your chapter and ask if anyone is willing to take over.
+7. If no one comes forward, we will make an announcement in the community slack to see if anyone is willing to take over. 
+8. If despite the above efforts things do not work out, you will receive an email/slack message with the date in which your chapter will retire.
+The leadership team will then retire the chapter and close/suspend any other related accounts.
 
-If things do not work out as expected and you wish to retire your chapter, be aware that subscriptions cannot be paused. If you choose to retire as an organizer (and there are no other organizers), we would like for you to email your meetup group to see if there is anyone else from the group who would like to take over the chapter.  If you cannot find anyone, we will do our best to find somebody else willing to take over your chapter. 
-
-If no one can take care of your chapter, we will have to delete:
-
-- your meetup.com page,
-- your R-Ladies email address.
-
-If you setup a local Slack, Twitter, Facebook or other social accounts, please make sure these are setup using the R-Ladies email address, or transfer those to us. Please email info@rladies.org if you need any clarifications.
+Should you wish to chat with us about options, please feel free to contact the leadership team on the organizers slack or email info@rladies.org.
