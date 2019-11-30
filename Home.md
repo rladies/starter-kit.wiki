@@ -5,14 +5,13 @@ After we reply to your email onboarding you, follow the instructions below to se
 
 ### Step-by-step guide for new chapters:
 
-1. Check the [current chapters](https://github.com/rladies/starter-kit/blob/master/Current-Chapters.csv)
-2. Setup your [tech infrastructure](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
-3. Here are a few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
-4. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct)
-5. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
-6. [Retiring a chapter](https://github.com/rladies/starter-kit/wiki/Retiring-a-Chapter)
-7. Claiming [expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
-8. Have questions? Take a look at our [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions) 
+1. Setup your [tech infrastructure](https://github.com/rladies/starter-kit/wiki/Tech-Infrastructure-for-Chapters)
+2. Here are a few suggestions to [organise events](https://github.com/rladies/starter-kit/wiki/Organising-Events)
+3. Make sure you read and comply with our [code of conduct](https://github.com/rladies/starter-kit/wiki/Code-of-Conduct)
+4. Have a look at our [centralised resources](https://github.com/rladies/starter-kit/wiki/Centralised-Resources) and check how you can [contribute](https://github.com/rladies/starter-kit/wiki/Contribute) to R-Ladies repositories
+5. [Retiring a chapter](https://github.com/rladies/starter-kit/wiki/Retiring-a-Chapter)
+6. Claiming [expenses](https://github.com/rladies/starter-kit/wiki/Expenses)
+7. Have questions? Take a look at our [Frequently Asked Questions](https://github.com/rladies/starter-kit/wiki/Frequently-Asked-Questions) 
 
 ### Rules and Guidelines
 
