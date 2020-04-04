@@ -13,10 +13,13 @@ Please note: **Active groups** have had an event in the past 6 months or have an
 2. We notify inactive chapters that they are going to be retired soon. Notifications are sent to <chapter_name>@rladies.org, please check emails regularly.
 3. If no answer is received we will message the organisers on slack (please check slack regularly).
 4. If no answer is received, we assume you are happy to retire your chapter.
-5. If you struggle to organise events, please let us know and we will put you in contact with an experienced organiser that could mentor you. Remember that if you organise an event, your chapter is automatically removed from the list of retiring chapters.
-6. If you are busy and can no longer organise events, please let us know asap and send us login credentials to local email/slack/twitter/facebook etc. Please also message the members of your chapter and ask if anyone is willing to take over.
-7. If no one comes forward, we will make an announcement in the community slack to see if anyone is willing to take over. 
-8. If despite the above efforts things do not work out, you will receive an email/slack message with the date in which your chapter will retire.
-The leadership team will then retire the chapter and close/suspend any other related accounts.
+
+Things you could do:
+
+- If you struggle to organise events, please let us know and we will put you in contact with an experienced organiser that could mentor you.
+- Please message the members of your chapter on meetup and ask if anyone is willing to take over.
+- If no one comes forward, please make an announcement in the community slack to see if anyone is willing to take over. 
+
+Remember that if you organise an event, your chapter is automatically removed from the list of retiring chapters. However, if you are busy and can no longer organise events, please let us know asap and send us login credentials to local email/slack/twitter/facebook etc. The leadership team will retire the chapter and close/suspend any other related accounts.
 
 Should you wish to chat with us about options, please feel free to contact the leadership team on the organizers slack or email info@rladies.org.
