@@ -10,9 +10,8 @@ Please note: **Active groups** have had an event in the past 6 months or have an
 🚨**If your chapter is labelled as 'inactive', below are the steps we follow:**
 
 1. At the beginning of every quarter a list is compiled with inactive chapters (no activity in the previous 6 months) and retirement is discussed during the first available leadership call. The list of inactive chapters is also available here: https://r-community.github.io/user-groups/rladies.html.
-2. We notify inactive chapters that they are going to be retired soon. Notifications are sent to <chapter_name>@rladies.org, please check emails regularly.
-3. If no answer is received we will message the organisers on slack (please check slack regularly).
-4. If no answer is received, we assume you are happy to retire your chapter.
+2. We notify inactive chapters that they are going to be retired soon. Notifications are sent to <chapter_name>@rladies.org or via slack private messages, please check email and slack regularly.
+3. If no answer is received, we assume you are happy to retire your chapter.
 
 Things you could do:
 
