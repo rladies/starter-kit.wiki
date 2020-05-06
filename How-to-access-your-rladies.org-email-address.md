@@ -73,7 +73,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail7.png)
 
 8. Insert username (here you should enter the entire email address!!!), password and select your preferences. 
-![](https://github.com/rladies/starter-kit/blob/master/figures/gmail8.png)
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail8_new.png)
 
 9. Finally click on 'Add account'.
 
