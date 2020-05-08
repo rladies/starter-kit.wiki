@@ -57,7 +57,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 
 4. Insert SMTP (smtp.dreamhost.com), port (465), username (here you should enter the entire email address!!!), password and select 'secure connection using SSL'. 
 
-![](https://github.com/rladies/starter-kit/blob/master/figures/gmail4_new.png)
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail4_correct.png)
 
 5. Finally click on 'Add account'.
 
@@ -72,10 +72,10 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 8. Select 'Import emails from my other account (POP3)', then click 'Next'. 
 ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail7.png)
 
-8. Insert username (here you should enter the entire email address!!!), password and select your preferences. 
-![](https://github.com/rladies/starter-kit/blob/master/figures/gmail8_new.png)
+9. Insert username (here you should enter the entire email address!!!), password and select your preferences. 
+![](https://github.com/rladies/starter-kit/blob/master/figures/gmail8_correct.png)
 
-9. Finally click on 'Add account'.
+10. Finally click on 'Add account'.
 
 ### Outlook
 
