@@ -8,7 +8,7 @@
 
 #### Meetup 
 
-* Ask Claudia (@claudia) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
+* Ask Patricia (@patriLoto) or Claudia (@claudia) in the #new_chapters channel on Slack to help get your meetup.com group set up. R-Ladies [meetup.com](meetup.com) accounts are paid for by the R-Ladies Organization using a grant from the R-Consortium.
 
 #### E-Mail
 
