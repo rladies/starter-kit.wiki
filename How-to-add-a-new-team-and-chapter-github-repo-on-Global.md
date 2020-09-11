@@ -1,4 +1,1 @@
-Check out the [R-Ladies chapter Github Repo](https://github.com/rladies/resources) with awesome presentation and training material. 
-
-[UNDER CONSTRUCTION]
-
+The wiki has been retired in favor of our new [organizational guidance](https://guide.rladies.org/)
